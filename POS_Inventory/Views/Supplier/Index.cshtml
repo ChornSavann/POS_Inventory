@@ -1,0 +1,119 @@
+﻿@model IEnumerable<POS_Inventory.Models.Supplier>
+@{
+    ViewData["Title"] = "Suppliers";
+    Layout = "_Layout";
+}
+
+<div class="content-wrapper">
+
+    <!-- Page Header -->
+    <div class="app-content-header my-4">
+        <div class="container-fluid">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md-6">
+                    <h2 class="fw-bold text-primary mb-0">
+                        <i class="bi bi-people"></i> Supplier List
+                    </h2>
+                    <p class="text-muted mt-1">Manage all your suppliers here</p>
+                </div>
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
+                    <a asp-action="Create" class="btn btn-success btn-lg">
+                        <i class="bi bi-plus-circle me-1"></i> Add Supplier
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Table -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0"><i class="bi bi-table me-2"></i> Supplier Table</h5>
+                    <span class="text-white-50">@Model.Count() items</span>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered align-middle mb-0">
+                            <thead class="table-dark text-white text-center">
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Contact</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Address</th>
+                                    <th>Note</th>
+                                    <th style="width: 140px;">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td>@item.Name</td>
+                                        <td>@item.ContactName</td>
+                                        <td>@item.Email</td>
+                                        <td>@item.Phone</td>
+                                        <td>@item.Address</td>
+                                        <td>@item.Note</td>
+                                        <td class="text-center">
+                                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning me-1" title="Edit">
+                                                <i class="bi bi-pencil"></i>
+                                            </a>
+                                            <button type="button" class="btn btn-sm btn-danger" onclick="confirmDelete(@item.Id)" title="Delete">
+                                                <i class="bi bi-trash"></i>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            // Toastr notifications
+            @if (TempData["success"] != null)
+            {
+                    <text>toastr.success('@TempData["success"]');</text>
+            }
+            @if (TempData["error"] != null)
+            {
+                    <text>toastr.error('@TempData["error"]');</text>
+            }
+            @if (TempData["info"] != null)
+            {
+                    <text>toastr.info('@TempData["info"]');</text>
+            }
+            @if (TempData["warning"] != null)
+            {
+                    <text>toastr.warning('@TempData["warning"]');</text>
+            }
+        });
+
+        // SweetAlert confirm delete
+        function confirmDelete(id) {
+            Swal.fire({
+                title: "Are you sure?",
+                text: "This action cannot be undone!",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonColor: "#3085d6",
+                cancelButtonColor: "#d33",
+                confirmButtonText: "Yes, delete it!"
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    window.location.href = '/Supplier/Delete/' + id;
+                }
+            });
+        }
+    </script>
+}

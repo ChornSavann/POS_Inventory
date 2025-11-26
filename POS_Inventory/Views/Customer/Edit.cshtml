@@ -1,0 +1,78 @@
+﻿@model POS_Inventory.Models.Customer
+
+<section class="content-header">
+    <div class="container-fluid">
+        <h1>Update Customer</h1>
+    </div>
+</section>
+
+<section class="content">
+    <div class="container-fluid">
+        <div class="card shadow-sm mb-4">
+            <div class="card-header text-black">
+                <h5 class="card-title mb-0">Update  Customer</h5>
+            </div>
+
+            <form asp-controller="Customer" asp-action="Edit" method="post">
+                <div class="card-body">
+                    <input type="hidden" asp-for="Id" />
+                    <!-- Row: Name + Gender -->
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label asp-for="Name" class="form-label">Name</label>
+                            <input asp-for="Name" class="form-control" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Gender" class="form-label">Gender</label>
+                            <select asp-for="Gender" class="form-select">
+                                <option value="">-- Select Gender --</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                            <span asp-validation-for="Gender" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <!-- Row: Phone + Email -->
+                    <div class="row g-3 mt-3">
+                        <div class="col-md-6">
+                            <label asp-for="Phone" class="form-label">Phone</label>
+                            <input asp-for="Phone" class="form-control" />
+                            <span asp-validation-for="Phone" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Email" class="form-label">Email</label>
+                            <input asp-for="Email" class="form-control" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <!-- Row: Address -->
+                    <div class="mb-3 mt-3">
+                        <label asp-for="Address" class="form-label">Address</label>
+                        <textarea asp-for="Address" class="form-control" rows="3"></textarea>
+                        <span asp-validation-for="Address" class="text-danger"></span>
+                    </div>
+
+                </div>
+
+                <!-- Card Footer -->
+                <div class="card-footer d-flex justify-content-start">
+                    <button type="submit" class="btn btn-warning me-2">
+                        <i class="bi bi-pencil"></i> Update
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-x-circle"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,73 @@
+﻿@{
+    ViewData["Title"] = "Edit";
+    Layout = "_Layout";
+}
+@model ItemType
+
+
+<section class="content-header">
+    <div class="container-fluid">
+        <div class="row mb-2 align-items-center">
+            <div class="col-sm-6 mt-2">
+                <h1 class="m-0">Edit Unit</h1>
+            </div>
+            <div class="col-sm-6">
+                <ol class="breadcrumb float-sm-end mb-0">
+                    <a asp-action="Index" class="btn btn-secondary">back</a>
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="content">
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- Quick Example Form -->
+            <div class="col-md-12">
+                <div class="card card-primary card-outline mb-4">
+                    <div class="card-header">
+                        <div class="card-title">Edit Unit</div>
+                    </div>
+
+                    <form asp-controller="ItemType" asp-action="Edit" method="post">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label asp-for="ItemtypeName" class="form-label">Unit</label>
+                                <input asp-for="ItemtypeName" class="form-control" />
+                                <span asp-validation-for="ItemtypeName" class="text-danger"></span>
+
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Note" class="form-label">Note</label>
+                                <textarea asp-for="Note" class="form-control" rows="3"></textarea>
+                                <span asp-validation-for="Note" class="text-danger"></span>
+                            </div>
+
+                        </div>
+                        <div class="card-footer">
+                            <div class="card-footer">
+                                <button type="submit" class="btn btn-success">
+                                    <i class="bi bi-pencil-square"></i> Update
+                                </button>
+                                <a asp-action="Index" class="btn btn-secondary">
+                                    <i class="bi bi-x-circle"></i> Cancel
+                                </a>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

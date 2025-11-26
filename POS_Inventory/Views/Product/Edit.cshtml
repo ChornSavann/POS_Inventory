@@ -1,0 +1,178 @@
+﻿@model Product
+
+@{
+    ViewData["Title"] = "Edit Product";
+    Layout = "_Layout";
+}
+
+<div class="content-wrapper">
+    <!-- Page Header -->
+    <section class="content-header my-3">
+        <div class="container-fluid">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h2 class="fw-bold text-primary mb-0">
+                        <i class="bi bi-pencil-square"></i> Edit Product
+                    </h2>
+                    <p class="text-muted mb-0">Update product details below</p>
+                </div>
+                <div>
+                    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">
+                        <i class="bi bi-arrow-left-circle"></i> Back to List
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <form asp-action="Edit" enctype="multipart/form-data" class="needs-validation" novalidate>
+                        <input type="hidden" asp-for="Id" />
+
+                        <!-- Product Name -->
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label fw-semibold">
+                                        <i class="bi bi-box-seam"></i> Product Name
+                                    </label>
+                                    <input asp-for="Name" class="form-control" placeholder="Enter product name" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="Qty" class="form-label">Quantity (from Purchases)</label>
+                                    <input asp-for="Qty" type="number" class="form-control" min="0" />
+                                    <span asp-validation-for="Qty" class="text-danger"></span>
+                                </div>
+                            </div>
+
+
+                        </div>
+                       
+
+                        <!-- Item Type + Unit -->
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label asp-for="ItemTypeId" class="form-label fw-semibold">
+                                    <i class="bi bi-diagram-3"></i> Item Type
+                                </label>
+                                <select asp-for="ItemTypeId" class="form-select">
+                                    <option value="">-- Select Item Type --</option>
+                                    @foreach (var t in ViewBag.ItemTypes)
+                                    {
+                                        <option value="@t.Id" selected="@(Model.ItemTypeId == t.Id)">
+                                            @t.ItemtypeName
+                                        </option>
+                                    }
+                                </select>
+                                <span asp-validation-for="ItemTypeId" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="UnitId" class="form-label fw-semibold">
+                                    <i class="bi bi-rulers"></i> Unit
+                                </label>
+                                <select asp-for="UnitId" class="form-select">
+                                    <option value="">-- Select Unit --</option>
+                                    @foreach (var u in ViewBag.Units)
+                                    {
+                                        <option value="@u.Id" selected="@(Model.UnitId == u.Id)">
+                                            @u.Name
+                                        </option>
+                                    }
+                                </select>
+                                <span asp-validation-for="UnitId" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Price and Cost -->
+                        <div class="row g-3 mt-2">
+                            <div class="col-md-6">
+                                <label asp-for="Price" class="form-label fw-semibold">
+                                    <i class="bi bi-cash-coin"></i> Price
+                                </label>
+                                <input asp-for="Price" class="form-control" placeholder="Enter price" />
+                                <span asp-validation-for="Price" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="Cost" class="form-label fw-semibold">
+                                    <i class="bi bi-wallet2"></i> Cost
+                                </label>
+                                <input asp-for="Cost" class="form-control" placeholder="Enter cost" />
+                                <span asp-validation-for="Cost" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Note -->
+                        <div class="mt-3">
+                            <label asp-for="Note" class="form-label fw-semibold">
+                                <i class="bi bi-sticky"></i> Note
+                            </label>
+                            <textarea asp-for="Note" class="form-control" rows="3" placeholder="Write product note..."></textarea>
+                            <span asp-validation-for="Note" class="text-danger"></span>
+                        </div>
+
+                        <!-- Image Upload -->
+                        <div class="mt-4">
+                            <label asp-for="ImageFile" class="form-label fw-semibold">
+                                <i class="bi bi-image"></i> Upload Image
+                            </label>
+                            <div class="row align-items-center g-3">
+                                <div class="col-md-3 text-center">
+                                    @if (!string.IsNullOrEmpty(Model.ImagePath))
+                                    {
+                                        <img id="previewImage" src="@Model.ImagePath"
+                                             class="rounded border shadow-sm"
+                                             style="width: 120px; height: 120px; object-fit: cover;" />
+                                    }
+                                    else
+                                    {
+                                        <img id="previewImage" src="~/images/no-image.png"
+                                             class="rounded border shadow-sm"
+                                             style="width: 120px; height: 120px; object-fit: cover;" />
+                                    }
+                                </div>
+                                <div class="col-md-9">
+                                    <input asp-for="ImageFile" type="file" class="form-control" accept="image/*" onchange="previewFile(this)" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="mt-4 text-end">
+                            <button type="submit" class="btn btn-success px-4">
+                                <i class="bi bi-save"></i> Save Changes
+                            </button>
+                            <a asp-action="Index" class="btn btn-secondary px-4 ms-2">
+                                <i class="bi bi-x-circle"></i> Cancel
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <script>
+        // Image preview on file select
+        function previewFile(input) {
+            const file = input.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    document.getElementById('previewImage').src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+    </script>
+}

@@ -1,0 +1,132 @@
+﻿@model IEnumerable<Item>
+
+@{
+    ViewData["Title"] = "Items List";
+}
+
+<div class="content-wrapper">
+    <!-- Page Header -->
+    <div class="app-content-header">
+        <div class="container-fluid">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md-6">
+                    <h2 class="mb-0 text-primary">
+                        <i class="bi bi-box-seam me-2"></i> Item Management
+                    </h2>
+                    <p class="text-muted mt-1">Manage all your items here</p>
+                </div>
+                <div class="col-md-6 text-md-end mt-2 mt-md-0">
+                    <a asp-action="Create" class="btn btn-success btn-lg shadow-sm">
+                        <i class="bi bi-plus-circle me-1"></i> Create Item
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Items Table -->
+    <section class="content">
+        <div class="container-fluid mt-0">
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0"><i class="bi bi-table me-2"></i> Item List</h5>
+                    <span class="text-white-50">@Model.Count() items</span>
+                </div>
+
+                <div class="card-body p-0">
+                  
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered align-middle mb-0">
+                            <thead class="table-dark text-center">
+                                <tr>
+                                    <th>#</th>
+                                    <th>Item Type</th>
+                                    <th>Unit</th>
+                                    <th class="text-center">Price</th>
+                                    <th class="text-center">Cost</th>
+                                    <th>Note</th>
+                                    <th style="width: 190px;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-center">
+                                @if (!Model.Any())
+                                {
+                                    <tr>
+                                        <td colspan="7" class="text-center text-muted">No items found.</td>
+                                    </tr>
+                                }
+                                else
+                                {
+                                    int i = 1;
+                                    foreach (var item in Model)
+                                    {
+                                        <tr class="align-middle">
+                                            <td class="text-center">@i</td>
+                                            <td>@item.Type?.ItemtypeName</td>
+                                            <td>@item.Unit?.Name</td>
+                                            <td class="text-center text-success fw-semibold">
+                                                @item.Price.ToString("C", System.Globalization.CultureInfo.GetCultureInfo("en-US"))
+                                            </td>
+                                            <td class="text-center text-danger">
+                                                @item.Cost.ToString("C", System.Globalization.CultureInfo.GetCultureInfo("en-US"))
+                                            </td>
+                                            <td>@item.Note</td>
+                                            <td class="text-center">
+                                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary me-1">
+                                                    <i class="bi bi-pencil-square"></i> Edit
+                                                </a>
+                                                <button type="button" class="btn btn-sm btn-danger" onclick="confirmDelete(@item.Id)">
+                                                    <i class="bi bi-trash"></i> Delete
+                                                </button>
+                                            </td>
+                                        </tr>
+                                        i++;
+                                    }
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            @if (TempData["success"] != null)
+            {
+                    <text>toastr.success('@TempData["success"]');</text>
+            }
+            @if (TempData["error"] != null)
+            {
+                    <text>toastr.error('@TempData["error"]');</text>
+            }
+            @if (TempData["info"] != null)
+            {
+                    <text>toastr.info('@TempData["info"]');</text>
+            }
+            @if (TempData["warning"] != null)
+            {
+                    <text>toastr.warning('@TempData["warning"]');</text>
+            }
+        });
+
+        function confirmDelete(id) {
+            Swal.fire({
+                title: "Are you sure?",
+                text: "This action cannot be undone!",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonColor: "#3085d6",
+                cancelButtonColor: "#d33",
+                confirmButtonText: "Yes, delete it!"
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    window.location.href = '/Item/Delete/' + id;
+                }
+            });
+        }
+    </script>
+}

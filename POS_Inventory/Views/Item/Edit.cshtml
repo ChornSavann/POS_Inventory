@@ -1,0 +1,95 @@
+﻿@model Item
+
+<section class="content-header">
+    <div class="container-fluid">
+        <h1>Edit Item</h1>
+    </div>
+</section>
+
+<section class="content">
+    <div class="container-fluid">
+        <div class="card shadow-sm mb-4">
+            <div class="card-header text-black bg-light">
+                <h5 class="card-title mb-0">
+                    <i class="bi bi-pencil-square"></i> Edit Item
+                </h5>
+            </div>
+
+            <form asp-controller="Item" asp-action="Edit" method="post">
+                @Html.AntiForgeryToken()
+                @Html.HiddenFor(m => m.Id) <!-- Important: keeps item ID -->
+
+                <div class="card-body">
+
+                    <!-- Row: Item Type + Unit -->
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label asp-for="ItemTypeId" class="form-label">Item Type</label>
+                            <select asp-for="ItemTypeId" class="form-select">
+                                <option value="">-- Select Item Type --</option>
+                                @foreach (var t in ViewBag.ItemTypes)
+                                {
+                                    <option value="@t.Id" selected="@(t.Id == Model.ItemTypeId)">
+                                        @t.ItemtypeName
+                                    </option>
+                                }
+                            </select>
+                            <span asp-validation-for="ItemTypeId" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="UnitId" class="form-label">Unit</label>
+                            <select asp-for="UnitId" class="form-select">
+                                <option value="">-- Select Unit --</option>
+                                @foreach (var u in ViewBag.Units)
+                                {
+                                    <option value="@u.Id" selected="@(u.Id == Model.UnitId)">
+                                        @u.Name
+                                    </option>
+                                }
+                            </select>
+                            <span asp-validation-for="UnitId" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <!-- Row: Price + Cost -->
+                    <div class="row g-3 mt-3">
+                        <div class="col-md-6">
+                            <label asp-for="Price" class="form-label">Price</label>
+                            <input asp-for="Price" class="form-control" />
+                            <span asp-validation-for="Price" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Cost" class="form-label">Cost</label>
+                            <input asp-for="Cost" class="form-control" />
+                            <span asp-validation-for="Cost" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <!-- Note -->
+                    <div class="mb-3 mt-3">
+                        <label asp-for="Note" class="form-label">Note</label>
+                        <textarea asp-for="Note" class="form-control" rows="3"></textarea>
+                        <span asp-validation-for="Note" class="text-danger"></span>
+                    </div>
+
+                </div>
+
+                <!-- Card Footer -->
+                <div class="card-footer d-flex justify-content-start">
+                    <button type="submit" class="btn btn-success me-2">
+                        <i class="bi bi-check-circle"></i> Save Changes
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-x-circle"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

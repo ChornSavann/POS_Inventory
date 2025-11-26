@@ -1,0 +1,96 @@
+﻿@model POS_Inventory.Models.Supplier
+@{
+    ViewData["Title"] = "Create Supplier";
+    Layout = "_Layout";
+}
+
+<div class="content-wrapper mt-3">
+    <section class="content-header">
+        <div class="container-fluid">
+            <h3>Create Supplier</h3>
+        </div>
+    </section>
+
+    <section class="content">
+        <div class="container-fluid col-md-12">
+            <div class="card card-primary card-outline mb-4">
+                <div class="card-header">
+                    <div class="card-title"> <i class="bi bi-box-seam me-2"></i>Supplier</div>
+                </div>
+                <form asp-action="Create" method="post" class="card card-body shadow-sm border-0 p-4">
+
+                    <!-- Row 1: Name & Contact Name -->
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Name" class="form-label"></label>
+                                <input asp-for="Name" class="form-control" placeholder="Enter supplier name" />
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="ContactName" class="form-label"></label>
+                                <input asp-for="ContactName" class="form-control" placeholder="Enter contact person" />
+                                <span asp-validation-for="ContactName" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Address & Note -->
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Address" class="form-label"></label>
+                                <textarea asp-for="Address" class="form-control" placeholder="Enter address"></textarea>
+                                <span asp-validation-for="Address" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Note" class="form-label"></label>
+                                <textarea asp-for="Note" class="form-control" placeholder="Additional notes"></textarea>
+                                <span asp-validation-for="Note" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Email & Phone -->
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Email" class="form-label"></label>
+                                <input asp-for="Email" type="email" class="form-control" placeholder="Enter email" />
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Phone" class="form-label"></label>
+                                <input asp-for="Phone" type="tel" class="form-control" placeholder="Enter phone number" />
+                                <span asp-validation-for="Phone" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="mt-3">
+                        <button type="submit" class="btn btn-primary me-2">
+                            <i class="bi bi-save"></i> Save
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                    </div>
+
+                </form>
+            </div>
+           
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

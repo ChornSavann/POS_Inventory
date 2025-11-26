@@ -1,0 +1,138 @@
+﻿@model POS_Inventory.Models.Units
+
+@{
+    ViewData["Title"] = "Edit Unit";
+    Layout = "_Layout";
+}
+
+<section class="content-header py-2">
+    <div class="container-fluid">
+        <div class="row mb-2 align-items-center">
+            <div class="col-sm-6">
+                <a asp-action="Index" class="btn btn-outline-secondary shadow-sm">
+                    <i class="bi bi-arrow-left-circle me-1"></i> Back
+                </a>
+            </div>
+
+            <div class="col-sm-6 text-sm-end">
+                <h5 class="mb-0 fw-semibold text-muted">
+                    <i class="bi bi-card-list me-1"></i> Manage Data
+                </h5>
+            </div>
+        </div>
+
+        <hr class="mt-0">
+    </div>
+</section>
+
+
+<section class="content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card card-primary card-outline mb-4">
+                    <div class="card-header">
+                        <div class="card-title">Edit Unit</div>
+                    </div>
+
+                    <form asp-action="Edit" method="post">
+                        <input type="hidden" asp-for="Id" />
+
+                        <div class="card-body">
+
+                            <!-- Code -->
+                            <div class="mb-3">
+                                <label asp-for="Code" class="form-label fw-bold">Code<span class="text-danger fw-bold"> *</span></label>
+                                <input asp-for="Code" class="form-control" />
+                                <span asp-validation-for="Code" class="text-danger"></span>
+                            </div>
+
+                            <!-- Name -->
+                            <div class="mb-3">
+                                <label asp-for="Name" class="form-label fw-bold">Unit Name</label>
+                                <input asp-for="Name" class="form-control" />
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+
+                            <!-- Base Unit -->
+                            <div class="mb-3">
+                                <label asp-for="BaseUnitId" class="form-label fw-bold">Base Unit</label>
+                                <select asp-for="BaseUnitId" class="form-select" id="BaseUnitSelect">
+                                    <option value="">-- None --</option>
+                                    @if (ViewBag.BaseUnits != null)
+                                    {
+                                        foreach (var t in ViewBag.BaseUnits)
+                                        {
+                                            <option value="@t.Id">@t.Name</option>
+                                        }
+                                    }
+                                </select>
+                                <span asp-validation-for="BaseUnitId" class="text-danger"></span>
+                            </div>
+
+                            <!-- Operation -->
+                            <div class="mb-3" id="OperationDiv" style="display:none;">
+                                <label asp-for="Operation" class="form-label fw-bold">Operation</label>
+                                <select asp-for="Operation" class="form-select">
+                                    <option value="">-- Select --</option>
+                                    <option value="*">*</option>
+                                    <option value="/">/</option>
+                                </select>
+                                <span asp-validation-for="Operation" class="text-danger"></span>
+                            </div>
+
+                            <!-- Operation Value -->
+                            <div class="mb-3" id="OperationValueDiv">
+                                <label asp-for="OperationValue" class="form-label fw-bold">Operation Value</label>
+                                <input asp-for="OperationValue" class="form-control" />
+                                <span asp-validation-for="OperationValue" class="text-danger"></span>
+                            </div>
+
+                            <!-- Note -->
+                            <div class="mb-3">
+                                <label asp-for="Note" class="form-label fw-bold">Note</label>
+                                <textarea asp-for="Note" class="form-control" rows="3"></textarea>
+                                <span asp-validation-for="Note" class="text-danger"></span>
+                            </div>
+
+                        </div>
+
+                        <div class="card-footer">
+                            <button type="submit" class="btn btn-success">
+                                <i class="bi bi-pencil-square"></i> Update
+                            </button>
+                            <a asp-action="Index" class="btn btn-secondary">
+                                <i class="bi bi-x-circle"></i> Cancel
+                            </a>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        $(document).ready(function () {
+            function toggleOperationFields() {
+                var baseUnit = $("#BaseUnitSelect").val();
+                if (baseUnit) {
+                    $("#OperationDiv").show();
+                    $("#OperationValueDiv").show();
+                } else {
+                    $("#OperationDiv").hide();
+                    $("#OperationValueDiv").hide();
+                    $("#Operation").val('');
+                    $("#OperationValue").val('');
+                }
+            }
+
+            toggleOperationFields();
+            $("#BaseUnitSelect").change(toggleOperationFields);
+        });
+    </script>
+}

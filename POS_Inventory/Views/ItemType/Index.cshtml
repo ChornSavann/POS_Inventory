@@ -1,0 +1,131 @@
+﻿@model IEnumerable<ItemType>
+@{
+    ViewData["Title"] = "Itemtype";
+    Layout = "_Layout";
+}
+<!-- Page Header -->
+<div class="app-content-header mb-3 mt-3">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <div class="col-sm-6">
+                <h3 class="mb-0">ItemType List</h3>
+            </div>
+            <div class="col-sm-6 text-sm-end">
+                <a asp-action="Create" class="btn btn-primary">
+                    <i class="bi bi-plus-lg"></i> Create
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Units Table Card -->
+<section class="content">
+    <div class="container-fluid">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                <h5 class="card-title mb-0">Itemtype Table</h5>
+                <span class="badge bg-light text-dark">@Model.Count() @("Units")</span>
+            </div>
+
+            <div class="card-body p-0">
+                <table class="table table-hover table-striped table-sm mb-0">
+                    <thead class="table-primary">
+                        <tr>
+                            <th style="width: 50px;">#</th>
+                            <th>ItemType</th>
+                            <th>Note</th>
+                            <th style="width: 180px;">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+                        {
+                            <tr>
+                                <td colspan="4" class="text-center text-muted py-3">No units found.</td>
+                            </tr>
+                        }
+                        else
+                        {
+                            int i = 1;
+                            @foreach (var itemtype in Model)
+                            {
+                                <tr class="align-middle">
+                                    <td>@i</td>
+                                    <td>@itemtype.ItemtypeName</td>
+                                    <td>@itemtype.Note</td>
+                                    <td>
+                                        <a asp-action="Edit" asp-route-id="@itemtype.Id"
+                                           class="btn btn-sm btn-primary me-1">
+                                            <i class="bi bi-pencil-square"></i> Edit
+                                        </a>
+                                        <button type="button" class="btn btn-sm btn-danger"
+                                                onclick="confirmDelete(@itemtype.Id)">
+                                            <i class="bi bi-trash"></i> Delete
+                                        </button>
+
+                                    </td>
+                                </tr>
+                                i++;
+                            }
+
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    @* <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> *@
+    <script>
+        @if (TempData["SuccessMessage"] != null)
+        {
+                    <text>
+                        Swal.fire({
+                            title: "ITemtype..!",
+                            text: "@TempData["SuccessMessage"]",
+                            icon: "success",
+                            confirmButtonText: "OK"
+                        });
+                    </text>
+        }
+
+        function showSuccess() {
+            Swal.fire({
+                title: "Good job!",
+                text: "You clicked the button!",
+                icon: "success",
+                confirmButtonText: "OK"
+            });
+        }
+    </script>
+    <script>
+        function confirmDelete(id) {
+            Swal.fire({
+                title: "Are you sure You Want to Delete this..?",
+                // text: "You won't be able to revert this!",
+                icon: "question",
+                showCancelButton: true,
+                confirmButtonColor: "#3085d6",
+                cancelButtonColor: "#d33",
+                confirmButtonText: "Delete"
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    // Submit delete form via AJAX or redirect
+                    // Option 1: Redirect to Delete action
+                    window.location.href = '/ItemType/Delete/' + id;
+
+                    // Option 2: Show success (if using AJAX)
+                    // Swal.fire({
+                    //     title: "Deleted!",
+                    //     text: "Your unit has been deleted.",
+                    //     icon: "success"
+                    // });
+                }
+            });
+        }
+    </script>
+}
+

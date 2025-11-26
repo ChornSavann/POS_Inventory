@@ -1,0 +1,172 @@
+﻿@model Order
+
+@{
+    ViewData["Title"] = "New Order";
+    var products = ViewBag.Products as List<Product>;
+}
+
+<div class="container mt-4">
+    <h2 class="fw-bold mb-4 text-primary">Create Order</h2>
+
+    <form asp-action="Create" method="post">
+        <div class="row">
+
+            <!-- Invoice -->
+            <div class="col-md-4 mb-3">
+                <label class="form-label">Invoice No</label>
+                <input type="text" class="form-control" asp-for="InvoiceNo" required />
+            </div>
+
+            <!-- Discount -->
+            <div class="col-md-4 mb-3">
+                <label class="form-label">Discount ($)</label>
+                <input type="number" class="form-control" id="discount" value="0" min="0" step="0.1" />
+            </div>
+
+            <!-- Order Date -->
+            <div class="col-md-4 mb-3">
+                <label class="form-label">Order Date</label>
+                <input type="datetime-local" class="form-control" asp-for="OrderDate" />
+            </div>
+        </div>
+
+        <hr />
+
+        <!-- Product Select -->
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label class="form-label">Product</label>
+                <select class="form-select" id="productSelect">
+                    <option value="">-- Select Product --</option>
+                    @foreach (var p in products)
+                    {
+                        <option value="@p.Id" data-price="@p.Price">
+                            @p.Name (@p.Price$)
+                        </option>
+                    }
+                </select>
+            </div>
+
+            <!-- Qty -->
+            <div class="col-md-3">
+                <label class="form-label">Qty</label>
+                <input type="number" class="form-control" id="qty" min="1" value="1" required/>
+            </div>
+
+            <!-- Add Btn -->
+            <div class="col-md-3 d-flex align-items-end">
+                <button type="button" class="btn btn-success w-100" id="addToCart">
+                    + Add to Cart
+                </button>
+            </div>
+        </div>
+
+        <!-- CART TABLE -->
+        <table class="table table-bordered table-striped" id="cartTable">
+            <thead class="table-dark">
+                <tr>
+                    <th>Product</th>
+                    <th width="120">Qty</th>
+                    <th width="120">Price</th>
+                    <th width="120">Total</th>
+                    <th width="80">#</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <hr />
+
+        <!-- TOTAL SECTION -->
+        <div class="row justify-content-end">
+            <div class="col-md-4">
+                <label class="form-label">Subtotal ($)</label>
+                <input type="text" class="form-control" id="subTotal" readonly />
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">Grand Total ($)</label>
+                <input type="text" class="form-control" id="grandTotal" readonly />
+            </div>
+        </div>
+
+        <br>
+
+        <button type="submit" class="btn btn-primary w-100 btn-lg">Save Order</button>
+
+        <!-- Hidden items to send to server -->
+        <div id="orderItems"></div>
+
+    </form>
+</div>
+
+
+<!-- jQuery Script -->
+<script>
+    function calculateTotal() {
+        let subtotal = 0;
+
+        $("#cartTable tbody tr").each(function () {
+            let rowTotal = parseFloat($(this).find(".line-total").text());
+            subtotal += rowTotal;
+        });
+
+        $("#subTotal").val(subtotal.toFixed(2));
+
+        let discount = parseFloat($("#discount").val()) || 0;
+        let grand = subtotal - discount;
+
+        $("#grandTotal").val(grand.toFixed(2));
+    }
+
+    // Add to cart
+    $("#addToCart").click(function () {
+        let productId = $("#productSelect").val();
+        let productName = $("#productSelect option:selected").text();
+        let price = parseFloat($("#productSelect option:selected").data("price"));
+        let qty = parseInt($("#qty").val());
+
+        if (!productId) {
+            alert("Please select a product");
+            return;
+        }
+
+        let total = price * qty;
+
+        let row = `
+            <tr>
+                <td>${productName}<input type="hidden" name="OrderItems[].ProductId" value="${productId}" /></td>
+                <td><input type="number" class="form-control qty-input" name="OrderItems[].Qty" value="${qty}" min="1" /></td>
+                <td>${price.toFixed(2)}<input type="hidden" name="OrderItems[].Price" value="${price}" /></td>
+                <td class="line-total">${total.toFixed(2)}</td>
+                <td><button type="button" class="btn btn-danger btn-sm remove">X</button></td>
+            </tr>
+        `;
+
+        $("#cartTable tbody").append(row);
+
+        calculateTotal();
+    });
+
+    // Remove Row
+    $(document).on("click", ".remove", function () {
+        $(this).closest("tr").remove();
+        calculateTotal();
+    });
+
+    // Qty change recalculation
+    $(document).on("input", ".qty-input", function () {
+        let qty = parseInt($(this).val());
+        let price = parseFloat($(this).closest("tr").find("input[name='OrderItems[].Price']").val());
+        let newTotal = qty * price;
+
+        $(this).closest("tr").find(".line-total").text(newTotal.toFixed(2));
+
+        calculateTotal();
+    });
+
+    // Discount change
+    $("#discount").on("input", function () {
+        calculateTotal();
+    });
+</script>

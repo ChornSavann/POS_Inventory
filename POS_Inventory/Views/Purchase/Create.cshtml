@@ -1,0 +1,117 @@
+﻿@model POS_Inventory.Models.Purchase
+@{
+    ViewData["Title"] = "Add Purchase";
+    Layout = "_Layout";
+}
+
+<div class="content-wrapper">
+    <!-- Header -->
+    <section class="content-header mb-3 mt-3">
+        <div class="container-fluid">
+            <div class="d-flex justify-content-between align-items-center">
+                <h3 class="fw-bold mb-0">
+                    <i class="bi bi-cart-plus text-primary"></i> Add New Purchase
+                </h3>
+                <a asp-action="Index" class="btn btn-outline-secondary btn-sm">
+                    <i class="bi bi-arrow-left"></i> Back to List
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form -->
+    <section class="content">
+        <div class="container-fluid col-md-12">
+                    <div class="card card-primary card-outline mb-4">
+                        <div class="card-header">
+                            <div class="card-title"> <i class="bi bi-box-seam me-2"></i>Purchase Detail </div>
+                        </div>
+                <form asp-action="Create" method="post" class="card card-body shadow-sm border-0 p-4">
+                            <div class="row g-4">
+                                <!-- Product -->
+                                <div class="col-md-6">
+                                    <label asp-for="ProductId" class="form-label fw-semibold">
+                                        <i class="bi bi-box"></i> Product
+                                    </label>
+                                    <select asp-for="ProductId" class="form-select form-select"
+                                            asp-items="@(new SelectList(ViewBag.Products, "Id", "Name"))">
+                                        <option value="">-- Select Product --</option>
+                                    </select>
+                                    <span asp-validation-for="ProductId" class="text-danger small"></span>
+                                </div>
+
+                                <!-- Supplier -->
+                                <div class="col-md-6">
+                                    <label asp-for="SupplierId" class="form-label fw-semibold">
+                                        <i class="bi bi-person-badge"></i> Supplier
+                                    </label>
+                                    <select asp-for="SupplierId" class="form-select form-select"
+                                            asp-items="@(new SelectList(ViewBag.Suppliers, "Id", "Name"))">
+                                        <option value="">-- Select Supplier --</option>
+                                    </select>
+                                    <span asp-validation-for="SupplierId" class="text-danger small"></span>
+                                </div>
+
+                                <!-- Quantity -->
+                                <div class="col-md-6">
+                                    <label asp-for="Quantity" class="form-label fw-semibold">
+                                        <i class="bi bi-123"></i> Quantity
+                                    </label>
+                                    <input asp-for="Quantity" type="number" min="1"
+                                           class="form-control form-control"
+                                           placeholder="Enter quantity" />
+                                    <span asp-validation-for="Quantity" class="text-danger small"></span>
+                                </div>
+
+                                <!-- Price -->
+                                <div class="col-md-6">
+                                    <label asp-for="Price" class="form-label fw-semibold">
+                                        <i class="bi bi-currency-dollar"></i> Unit Price
+                                    </label>
+                                    <input asp-for="Price" type="number" step="0.01"
+                                           class="form-control form-control"
+                                           placeholder="Enter price" />
+                                    <span asp-validation-for="Price" class="text-danger small"></span>
+                                </div>
+
+                                <!-- Purchase Date -->
+                                <div class="col-md-6">
+                                    <label asp-for="PurchaseDate" class="form-label fw-semibold">
+                                        <i class="bi bi-calendar-date"></i> Purchase Date
+                                    </label>
+                                    <input asp-for="PurchaseDate" type="date"
+                                           class="form-control form-control" />
+                                    <span asp-validation-for="PurchaseDate" class="text-danger small"></span>
+                                </div>
+
+                                <!-- Note -->
+                                <div class="col-md-6">
+                                    <label asp-for="Note" class="form-label fw-semibold">
+                                        <i class="bi bi-journal-text"></i> Note
+                                    </label>
+                                    <textarea asp-for="Note" rows="3"
+                                              class="form-control form-control"
+                                              placeholder="Optional note"></textarea>
+                                    <span asp-validation-for="Note" class="text-danger small"></span>
+                                </div>
+                            </div>
+
+                            <!-- Buttons -->
+                            <div class="mt-4 text-end">
+                                <button type="submit" class="btn btn-primary px-4 me-2">
+                                    <i class="bi bi-save"></i> Save
+                                </button>
+                                <a asp-action="Index" class="btn btn-secondary px-4">
+                                    <i class="bi bi-x-circle"></i> Cancel
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+            
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

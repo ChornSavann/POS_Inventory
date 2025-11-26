@@ -1,0 +1,83 @@
+﻿<!-- Product Detail Modal -->
+@model Product
+<div class="modal fade" id="productModal-@Model.Id" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content shadow">
+
+            <!-- Modal Header -->
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title" id="productModalLabel">Product Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="modal-body" id="modalContent">
+                <div class="row g-3">
+
+                    <!-- Product Image -->
+                    <div class="col-md-5 text-center">
+                        @if (!string.IsNullOrEmpty(Model.ImagePath))
+                        {
+                            <img src="@Model.ImagePath" class="img-fluid rounded shadow-sm" alt="@Model.Name" style="max-height: 250px;" />
+                        }
+                        else
+                        {
+                            <div class="border rounded p-5 text-muted">No Image Available</div>
+                        }
+                    </div>
+
+                    <!-- Product Info Table -->
+                    <div class="col-md-7">
+                        <table class="table table-borderless table-sm">
+                            <tbody>
+                                <tr>
+                                    <th scope="row" style="width: 120px;" >Name:</th>
+                                    <td class="text-success fw-bold">@Model.Name</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Item Type:</th>
+                                    <td>@Model.ItemType?.ItemtypeName</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Unit:</th>
+                                    <td>@Model.Unit?.Name</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Price:</th>
+                                    <td class="text-success fw-bold">
+                                        @Model.Price.ToString("C", System.Globalization.CultureInfo.GetCultureInfo("en-US"))
+                                    </td> 
+                                </tr>
+                                <tr>
+                                    <th scope="row">Cost:</th>
+                                    <td>
+                                        @Model.Cost.ToString("C", System.Globalization.CultureInfo.GetCultureInfo("en-US"))
+                                    </td>
+                                </tr>
+                                <tr>
+                                    
+                                    <th scope="row" >Total Purchased</th>
+                                    <td class="text-warning fw-bold">@(Model.Purchases?.Sum(p => p.Quantity) ?? 0)</td>
+
+                                </tr>
+                                <tr>
+                                    <th scope="row">Note:</th>
+                                    <td>@Model.Note</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="bi bi-x-circle"></i> Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>

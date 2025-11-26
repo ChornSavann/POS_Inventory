@@ -1,0 +1,105 @@
+﻿@model Product
+
+@* <section class="content-header">
+    <div class="container-fluid">
+        <h1 class="fw-bold text-primary mb-3"><i class="bi bi-plus-circle me-2"></i>Create Product</h1>
+    </div>
+</section> *@
+
+<section class="content mt-3">
+    <div class="container-fluid">
+        <div class="card card-primary card-outline mb-4   ">
+            <div class="card-header">
+                <div class="card-title"> <i class="bi bi-box-seam me-2"></i>ProUdct Detail Unit</div>
+            </div>
+            <div class="card-body">
+                <form asp-action="Create" enctype="multipart/form-data">
+                    <!-- Product Name & Hidden Qty -->
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Name" for="Name" id="Name" class="form-label fw-semibold">Product Name</label>
+                            <input asp-for="Name" type="text" class="form-control" placeholder="Enter product name" required />
+                            <span asp-validation-for="Name" class="text-danger fw-bold"></span>
+                        </div>
+                        <div class="col-md-6" style="display:none;">
+                            <label asp-for="Qty"></label>
+                            <input asp-for="Qty" type="number" class="form-control" />
+                        </div>
+                    </div>
+
+                    <!-- Item Type & Unit -->
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="ItemTypeId" class="form-label fw-semibold">Item Type</label>
+                            <select asp-for="ItemTypeId" class="form-select">
+                                <option value="">-- Select Item Type --</option>
+                                @if (ViewBag.ItemTypes != null)
+                                {
+                                    foreach (var t in ViewBag.ItemTypes)
+                                    {
+                                        <option value="@t.Id">@t.ItemtypeName</option>
+                                    }
+                                }
+                            </select>
+                            <span asp-validation-for="ItemTypeId" class="text-danger fw-bold"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="UnitId" class="form-label fw-semibold">Unit</label>
+                            <select asp-for="UnitId" class="form-select">
+                                <option value="">-- Select Unit --</option>
+                                @if (ViewBag.Units != null)
+                                {
+                                    foreach (var u in ViewBag.Units)
+                                    {
+                                        <option value="@u.Id">@u.Name</option>
+                                    }
+                                }
+                            </select>
+                            <span asp-validation-for="UnitId" class="text-danger fw-bold"></span>
+                        </div>
+                    </div>
+
+                    <!-- Price & Cost -->
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Price" class="form-label fw-semibold">Price</label>
+                            <input asp-for="Price" type="number" class="form-control" placeholder="Enter selling price" required />
+                            <span asp-validation-for="Price" class="text-danger fw-bold"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="Cost" class="form-label fw-semibold">Cost</label>
+                            <input asp-for="Cost" type="number" class="form-control" placeholder="Enter cost price" required />
+                            <span asp-validation-for="Cost" class="text-danger fw-bold"></span>
+                        </div>
+                    </div>
+
+                    <!-- Note -->
+                    <div class="mb-3">
+                        <label asp-for="Note" class="form-label fw-semibold">Note</label>
+                        <textarea asp-for="Note" class="form-control" rows="3" placeholder="Optional notes"></textarea>
+                        <span asp-validation-for="Note" class="text-danger"></span>
+                    </div>
+
+                    <!-- Image Upload -->
+                    <div class="mb-3">
+                        <label asp-for="ImageFile" class="form-label fw-semibold">Upload Image</label>
+                        <input asp-for="ImageFile" type="file" class="form-control" accept="image/*" />
+                        <span asp-validation-for="ImageFile" class="text-danger"></span>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="d-flex gap-2 mt-4">
+                        <button type="submit" class="btn btn-success"><i class="bi bi-check-circle me-1"></i>Save</button>
+                        <a asp-action="Index" class="btn btn-secondary"><i class="bi bi-x-circle me-1"></i>Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+  
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
