@@ -1,0 +1,710 @@
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\appsettings.Development.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\appsettings.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\libman.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.staticwebassets.runtime.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.staticwebassets.endpoints.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.exe
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.deps.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.runtimeconfig.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.pdb
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Azure.Core.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Azure.Identity.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Humanizer.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\JetBrains.Annotations.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Build.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Common.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.ClientModel.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.CodeDom.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Memory.Data.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\X.PagedList.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\X.PagedList.Mvc.Core.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.csproj.AssemblyReference.cache
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.GeneratedMSBuildEditorConfig.editorconfig
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.AssemblyInfoInputs.cache
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.AssemblyInfo.cs
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.csproj.CoreCompileInputs.cache
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.MvcApplicationPartsAssemblyInfo.cs
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.MvcApplicationPartsAssemblyInfo.cache
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.RazorAssemblyInfo.cache
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.RazorAssemblyInfo.cs
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\scopedcss\bundle\POS_Inventory.styles.css
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\scopedcss\projectbundle\POS_Inventory.bundle.scp.css
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\n8u8npxgkm-3w7jejt5b1.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4ztdakvoe6-1za78g898y.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\by4ofz4c9t-7xj2xr1d2u.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\8jp61frr6r-5vvclzyg2u.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\y2zbbva5vk-by7qm3p5ay.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\w83i49an14-2gtq6aaaas.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\kctduftjhv-1gn9y0qw56.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\dj73q4ex3u-rfiktk1e1o.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\cuvdkvwu7m-b9sayid5wm.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\q4q3yqxo3h-61n19gt1b8.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\yae2se7qdt-vtm9dvzpet.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\qf6lo3soi6-jmgwmyfb49.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\nllmy04vjm-lvs26kliyv.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\qjp2yrepab-z9jnjllrhx.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\8kyhbw5vfa-xtxxf3hu2r.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\fkce7le2cz-bqjiyaj88i.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\pxme4j9bja-c2jlpeoesf.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\7hbfshpzy7-erw9l3u2r3.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\5kanne6aov-aexeepp0ev.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vo0ifk8ub2-d7shbmvgxk.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4kdwvj21ro-ausgxo2sd3.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\lgpqf5gho1-k8d9w2qqmf.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vn353qq65b-cosvhxvwiu.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ae85tk014k-ub07r2b239.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\fsnl84e7a9-fvhpjtyr6v.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\2q1ertu3md-b7pk76d08c.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\icgl0yo67s-fsbi9cje9m.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\06iy3um675-rzd6atqjts.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\jboygftv9f-ee0r1s7dh0.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\xgu2ynh0sq-dxx9fxp4il.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\2p54jk5tde-jd9uben2k1.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\m1vv013cac-khv3u5hwcm.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\khnektfqwd-r4e9w2rdcm.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\78pl8t5xpd-lcd1t2u6c8.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\57bh3qd0i6-c2oey78nd0.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\pwa8mkecik-tdbxkamptv.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\5etbo8epep-j5mq2jizvt.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\8dlh6fc6uf-06098lyss8.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\szzkbsupao-nvvlpmu67g.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vfw6z1uxpc-s35ty4nyc5.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\3tal2891cd-pj5nd1wqec.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\aypokisi15-46ein0sx1k.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\9p0yw1fyu4-v0zj4ognzu.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\o5ofk65jhd-37tfw0ft22.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\x34ilg79wt-hrwsygsryq.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4barp3vn07-pk9g2wxc8p.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\zd83fk7wo8-ft3s53vfgj.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\omdj3qjto8-6cfz1n2cew.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\72dzlgl0qt-6pdc2jztkx.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\qgatpy018r-493y06b0oq.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\zqk9v01nrg-iovd86k7lj.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\7v8hdg7y22-vr1egmr9el.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\0hf8iy0j87-kbrnm935zg.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\zgedb0zpy3-jj8uyg4cgr.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\9b620hds9s-y7v9cxd14o.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\j69fyrpzps-notf2xhcfb.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\2hgizjrnzw-h1s4sie4z3.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\z5p7rl2dz4-63fj8s7r0e.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ecv62p5n1f-0j3bgjxly4.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\gpsgo5ch0e-47otxtyo56.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\tzu3gwy4el-4v8eqarkd7.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\u7d6kz9w4c-356vix0kms.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\lv89tz4cie-83jwlth58m.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\166mkkncv6-mrlpezrjn3.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4fn8jzf2dc-lzl9nlhx6b.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\05jbef9h4m-ag7o75518u.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\3hnzh1zoqm-x0q3zqp4vz.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ugsjdk2fpr-0i3buxo5is.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\337qrmgvm3-o1o13a6vjx.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vlcqoo7isq-ttgo8qnofa.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\uax5syig5c-2z0ns9nrw6.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ns6jwtwupb-muycvpuwrr.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\iod9b3jafk-87fc7y1x7t.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\xcugbg0ouc-mlv21k5csn.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\m6d16g3fkl-82ccz0o3wu.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\y7dbp1jjs7-82ccz0o3wu.gz
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.build.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.development.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inve.E5C4C296.Up2Date
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\refint\POS_Inventory.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.pdb
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.genruntimeconfig.cache
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\ref\POS_Inventory.dll
+D:\YASTER_3_BBU\ASP.NET BBU\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.sourcelink.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.csproj.AssemblyReference.cache
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.GeneratedMSBuildEditorConfig.editorconfig
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.AssemblyInfoInputs.cache
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.AssemblyInfo.cs
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.csproj.CoreCompileInputs.cache
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.MvcApplicationPartsAssemblyInfo.cs
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.MvcApplicationPartsAssemblyInfo.cache
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.RazorAssemblyInfo.cache
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.RazorAssemblyInfo.cs
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.sourcelink.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.dll
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\refint\POS_Inventory.dll
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.pdb
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\appsettings.Development.json
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\libman.json
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.staticwebassets.endpoints.json
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\appsettings.json
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.staticwebassets.runtime.json
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.exe
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.deps.json
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.runtimeconfig.json
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\POS_Inventory.pdb
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Azure.Core.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Azure.Identity.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Humanizer.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\JetBrains.Annotations.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Build.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Common.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.ClientModel.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.CodeDom.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Memory.Data.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\X.PagedList.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\X.PagedList.Mvc.Core.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\POS_Inventory\POS_Inventory\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\scopedcss\bundle\POS_Inventory.styles.css
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\scopedcss\projectbundle\POS_Inventory.bundle.scp.css
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\n8u8npxgkm-3w7jejt5b1.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4ztdakvoe6-1za78g898y.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\by4ofz4c9t-7xj2xr1d2u.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\8jp61frr6r-5vvclzyg2u.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\y2zbbva5vk-by7qm3p5ay.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\w83i49an14-2gtq6aaaas.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\kctduftjhv-1gn9y0qw56.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\dj73q4ex3u-rfiktk1e1o.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\cuvdkvwu7m-b9sayid5wm.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\q4q3yqxo3h-61n19gt1b8.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\yae2se7qdt-vtm9dvzpet.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\qf6lo3soi6-jmgwmyfb49.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\nllmy04vjm-lvs26kliyv.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\qjp2yrepab-z9jnjllrhx.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\8kyhbw5vfa-xtxxf3hu2r.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\fkce7le2cz-bqjiyaj88i.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\pxme4j9bja-c2jlpeoesf.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\7hbfshpzy7-erw9l3u2r3.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\5kanne6aov-aexeepp0ev.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vo0ifk8ub2-d7shbmvgxk.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4kdwvj21ro-ausgxo2sd3.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\lgpqf5gho1-k8d9w2qqmf.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vn353qq65b-cosvhxvwiu.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ae85tk014k-ub07r2b239.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\fsnl84e7a9-fvhpjtyr6v.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\2q1ertu3md-b7pk76d08c.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\icgl0yo67s-fsbi9cje9m.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\06iy3um675-rzd6atqjts.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\jboygftv9f-ee0r1s7dh0.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\xgu2ynh0sq-dxx9fxp4il.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\2p54jk5tde-jd9uben2k1.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\m1vv013cac-khv3u5hwcm.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\khnektfqwd-r4e9w2rdcm.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\78pl8t5xpd-lcd1t2u6c8.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\57bh3qd0i6-c2oey78nd0.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\pwa8mkecik-tdbxkamptv.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\5etbo8epep-j5mq2jizvt.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\8dlh6fc6uf-06098lyss8.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\szzkbsupao-nvvlpmu67g.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vfw6z1uxpc-s35ty4nyc5.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\3tal2891cd-pj5nd1wqec.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\aypokisi15-46ein0sx1k.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\9p0yw1fyu4-v0zj4ognzu.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\o5ofk65jhd-37tfw0ft22.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\x34ilg79wt-hrwsygsryq.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4barp3vn07-pk9g2wxc8p.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\zd83fk7wo8-ft3s53vfgj.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\omdj3qjto8-6cfz1n2cew.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\72dzlgl0qt-6pdc2jztkx.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\qgatpy018r-493y06b0oq.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\zqk9v01nrg-iovd86k7lj.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\7v8hdg7y22-vr1egmr9el.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\0hf8iy0j87-kbrnm935zg.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\zgedb0zpy3-jj8uyg4cgr.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\9b620hds9s-y7v9cxd14o.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\j69fyrpzps-notf2xhcfb.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\2hgizjrnzw-h1s4sie4z3.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\z5p7rl2dz4-63fj8s7r0e.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ecv62p5n1f-0j3bgjxly4.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\gpsgo5ch0e-47otxtyo56.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\tzu3gwy4el-4v8eqarkd7.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\u7d6kz9w4c-356vix0kms.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\lv89tz4cie-83jwlth58m.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\166mkkncv6-mrlpezrjn3.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\4fn8jzf2dc-lzl9nlhx6b.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\05jbef9h4m-ag7o75518u.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\3hnzh1zoqm-x0q3zqp4vz.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ugsjdk2fpr-0i3buxo5is.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\337qrmgvm3-o1o13a6vjx.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\vlcqoo7isq-ttgo8qnofa.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\uax5syig5c-2z0ns9nrw6.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\ns6jwtwupb-muycvpuwrr.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\iod9b3jafk-87fc7y1x7t.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\xcugbg0ouc-mlv21k5csn.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\m6d16g3fkl-82ccz0o3wu.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\compressed\y7dbp1jjs7-82ccz0o3wu.gz
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.build.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.development.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inve.E5C4C296.Up2Date
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\POS_Inventory.genruntimeconfig.cache
+D:\POS_Inventory\POS_Inventory\obj\Debug\net9.0\ref\POS_Inventory.dll

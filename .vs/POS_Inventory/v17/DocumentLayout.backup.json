@@ -1,0 +1,395 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\POS_Inventory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\models\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\models\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\item\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\item\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\item\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\item\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\item\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\item\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\itemtype\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\itemtype\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\purchase\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\purchase\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|d:\\pos_inventory\\pos_inventory\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AE1E352-1E5F-4D65-BAD4-73944E140358}|POS_Inventory\\POS_Inventory.csproj|solutionrelative:pos_inventory\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 285,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\appsettings.json",
+              "RelativeDocumentMoniker": "POS_Inventory\\appsettings.json",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\appsettings.json*",
+              "RelativeToolTip": "POS_Inventory\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-30T10:07:53.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\Supplier.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\Supplier.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:05:52.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Purchase.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\Purchase.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\Purchase.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\Purchase.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\Purchase.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:04:51.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\Product.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\Product.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\Product.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswBwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:03:38.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Units.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\Units.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\Units.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\Units.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\Units.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:02:15.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemType.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\ItemType.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\ItemType.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\ItemType.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\ItemType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:01:52.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\Item.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\Item.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:00:45.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\Customer.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\Customer.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:57:40.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderRequest.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\OrderRequest.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\OrderRequest.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\OrderRequest.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\OrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:49:34.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\OrderItem.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\OrderItem.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:49:28.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Models\\Order.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Models\\Order.cs",
+              "RelativeToolTip": "POS_Inventory\\Models\\Order.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:49:17.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "POS_Inventory\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:49:10.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\Item\\Create.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\Item\\Create.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\Item\\Create.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\Item\\Create.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwEUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T16:29:17.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\Item\\Edit.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\Item\\Edit.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\Item\\Edit.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\Item\\Edit.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAcwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T16:27:44.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\Item\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\Item\\Index.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\Item\\Index.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\Item\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBgAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T16:23:04.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\ItemType\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\ItemType\\Index.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\ItemType\\Index.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\ItemType\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T16:17:37.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\Purchase\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\Purchase\\Index.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\Purchase\\Index.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\Purchase\\Index.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T16:08:41.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "POS_Inventory\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "POS_Inventory\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:05:26.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAANIAAAAAAAAAAAAAAO0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T16:04:38.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T15:33:54.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\POS_Inventory\\POS_Inventory\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS_Inventory\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\POS_Inventory\\POS_Inventory\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "POS_Inventory\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAJwAAAAAoJmZmZkLwMcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T15:30:11.922Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 194,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
