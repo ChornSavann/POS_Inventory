@@ -1,30 +1,45 @@
 ﻿@model Item
 
-<section class="content-header">
-    <div class="container-fluid">
-        <h1>Edit Item</h1>
-    </div>
-</section>
+<div class="content-wrapper">
 
-<section class="content">
-    <div class="container-fluid">
-        <div class="card shadow-sm mb-4">
-            <div class="card-header text-black bg-light">
-                <h5 class="card-title mb-0">
-                    <i class="bi bi-pencil-square"></i> Edit Item
-                </h5>
+    <!-- Page Header -->
+    <div class="app-content-header my-3 p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="mb-1 text-primary fw-bold">
+                        <i class="bi bi-pencil-square me-2"></i> Edit Item
+                    </h2>
+                    <p class="text-muted mb-0">Update item details here</p>
+                </div>
+                <div class="col-md-6 text-md-end mt-2 mt-md-0">
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left-circle me-1"></i> Back to Items
+                    </a>
+                </div>
             </div>
+        </div>
+    </div>
 
-            <form asp-controller="Item" asp-action="Edit" method="post">
-                @Html.AntiForgeryToken()
-                @Html.HiddenFor(m => m.Id) <!-- Important: keeps item ID -->
+    <!-- Edit Form Card -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-light text-dark">
+                    <h5 class="card-title mb-0">
+                        <i class="bi bi-pencil-square me-2"></i> Item Details
+                    </h5>
+                </div>
 
-                <div class="card-body">
+                <form asp-controller="Item" asp-action="Edit" method="post" class="p-3">
+                    @Html.AntiForgeryToken()
+                    @Html.HiddenFor(m => m.Id)
 
-                    <!-- Row: Item Type + Unit -->
                     <div class="row g-3">
+
+                        <!-- Item Type -->
                         <div class="col-md-6">
-                            <label asp-for="ItemTypeId" class="form-label">Item Type</label>
+                            <label asp-for="ItemTypeId" class="form-label fw-semibold">Item Type</label>
                             <select asp-for="ItemTypeId" class="form-select">
                                 <option value="">-- Select Item Type --</option>
                                 @foreach (var t in ViewBag.ItemTypes)
@@ -37,8 +52,9 @@
                             <span asp-validation-for="ItemTypeId" class="text-danger"></span>
                         </div>
 
+                        <!-- Unit -->
                         <div class="col-md-6">
-                            <label asp-for="UnitId" class="form-label">Unit</label>
+                            <label asp-for="UnitId" class="form-label fw-semibold">Unit</label>
                             <select asp-for="UnitId" class="form-select">
                                 <option value="">-- Select Unit --</option>
                                 @foreach (var u in ViewBag.Units)
@@ -50,45 +66,45 @@
                             </select>
                             <span asp-validation-for="UnitId" class="text-danger"></span>
                         </div>
-                    </div>
 
-                    <!-- Row: Price + Cost -->
-                    <div class="row g-3 mt-3">
-                        <div class="col-md-6">
-                            <label asp-for="Price" class="form-label">Price</label>
+                        <!-- Price -->
+                        <div class="col-md-6 mt-2">
+                            <label asp-for="Price" class="form-label fw-semibold">Price</label>
                             <input asp-for="Price" class="form-control" />
                             <span asp-validation-for="Price" class="text-danger"></span>
                         </div>
 
-                        <div class="col-md-6">
-                            <label asp-for="Cost" class="form-label">Cost</label>
+                        <!-- Cost -->
+                        <div class="col-md-6 mt-2">
+                            <label asp-for="Cost" class="form-label fw-semibold">Cost</label>
                             <input asp-for="Cost" class="form-control" />
                             <span asp-validation-for="Cost" class="text-danger"></span>
                         </div>
+
+                        <!-- Note -->
+                        <div class="col-12 mt-3">
+                            <label asp-for="Note" class="form-label fw-semibold">Note</label>
+                            <textarea asp-for="Note" class="form-control" rows="3"></textarea>
+                            <span asp-validation-for="Note" class="text-danger"></span>
+                        </div>
+
                     </div>
 
-                    <!-- Note -->
-                    <div class="mb-3 mt-3">
-                        <label asp-for="Note" class="form-label">Note</label>
-                        <textarea asp-for="Note" class="form-control" rows="3"></textarea>
-                        <span asp-validation-for="Note" class="text-danger"></span>
+                    <!-- Form Actions -->
+                    <div class="mt-4 d-flex justify-content-start">
+                        <button type="submit" class="btn btn-success me-2">
+                            <i class="bi bi-check-circle me-1"></i> Save Changes
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary">
+                            <i class="bi bi-x-circle me-1"></i> Cancel
+                        </a>
                     </div>
-
-                </div>
-
-                <!-- Card Footer -->
-                <div class="card-footer d-flex justify-content-start">
-                    <button type="submit" class="btn btn-success me-2">
-                        <i class="bi bi-check-circle"></i> Save Changes
-                    </button>
-                    <a asp-action="Index" class="btn btn-secondary">
-                        <i class="bi bi-x-circle"></i> Cancel
-                    </a>
-                </div>
-            </form>
+                </form>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
+
+</div>
 
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />

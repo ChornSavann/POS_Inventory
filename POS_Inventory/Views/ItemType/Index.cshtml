@@ -3,129 +3,170 @@
     ViewData["Title"] = "Itemtype";
     Layout = "_Layout";
 }
-<!-- Page Header -->
-<div class="app-content-header mb-3 mt-3">
+
+<!-- Page Header with Search & Export -->
+<div class="app-content-header mb-3 mt-3 p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary">
     <div class="container-fluid">
-        <div class="row align-items-center">
-            <div class="col-sm-6">
-                <h3 class="mb-0">ItemType List</h3>
+        <div class="row align-items-center justify-content-between">
+
+            <!-- Title -->
+            <div class="col-md-6 mb-2 mb-md-0">
+                <h3 class="mb-1 text-primary fw-bold"><i class="bi bi-list-ul me-2"></i> ItemType List</h3>
+                <p class="text-muted mb-0">Manage all your item types here</p>
             </div>
-            <div class="col-sm-6 text-sm-end">
-                <a asp-action="Create" class="btn btn-primary">
-                    <i class="bi bi-plus-lg"></i> Create
+
+            <!-- Actions & Export Buttons -->
+            <div class="col-md-6 d-flex flex-column flex-md-row justify-content-md-end align-items-start align-items-md-center gap-2">
+                <a asp-action="Create" class="btn btn-primary shadow-sm px-3 py-2">
+                    <i class="bi bi-plus-lg me-1"></i> Create
                 </a>
+
+                <div class="d-flex gap-2">
+                    <button type="button" class="btn btn-outline-success shadow-sm px-3 py-2" onclick="exportExcelItemTypes()">
+                        <i class="bi bi-file-earmark-spreadsheet me-1"></i> Excel
+                    </button>
+                    <button type="button" class="btn btn-danger shadow-sm px-3 py-2" onclick="exportPDFItemTypes()">
+                        <i class="bi bi-file-earmark-pdf me-1"></i> PDF
+                    </button>
+                </div>
+            </div>
+
+            <!-- Search Input -->
+            <div class="col-12 mt-3">
+                <input type="text" id="itemTypeSearch" class="form-control form-control"
+                       placeholder="🔍 Search by item type or note..." />
             </div>
         </div>
     </div>
 </div>
 
-<!-- Units Table Card -->
+<!-- ItemType Table -->
 <section class="content">
     <div class="container-fluid">
-        <div class="card shadow-sm">
+        <div class="card shadow-sm border-0">
             <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
-                <h5 class="card-title mb-0">Itemtype Table</h5>
-                <span class="badge bg-light text-dark">@Model.Count() @("Units")</span>
+                <h5 class="mb-0"><i class="bi bi-table me-2"></i> ItemType Table</h5>
+                <span class="badge bg-light text-dark">@Model.Count() Units</span>
             </div>
 
             <div class="card-body p-0">
-                <table class="table table-hover table-striped table-sm mb-0">
-                    <thead class="table-primary">
-                        <tr>
-                            <th style="width: 50px;">#</th>
-                            <th>ItemType</th>
-                            <th>Note</th>
-                            <th style="width: 180px;">Actions</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @if (!Model.Any())
-                        {
+                <div class="table-responsive">
+                    <table id="itemTypeTable" class="table table-hover table-striped table-sm mb-0">
+                        <thead class="table-primary text-center">
                             <tr>
-                                <td colspan="4" class="text-center text-muted py-3">No units found.</td>
+                                <th style="width:50px">#</th>
+                                <th>ItemType</th>
+                                <th>Note</th>
+                                <th style="width:180px">Actions</th>
                             </tr>
-                        }
-                        else
-                        {
-                            int i = 1;
-                            @foreach (var itemtype in Model)
+                        </thead>
+                        <tbody>
+                            @if (!Model.Any())
                             {
-                                <tr class="align-middle">
-                                    <td>@i</td>
-                                    <td>@itemtype.ItemtypeName</td>
-                                    <td>@itemtype.Note</td>
-                                    <td>
-                                        <a asp-action="Edit" asp-route-id="@itemtype.Id"
-                                           class="btn btn-sm btn-primary me-1">
-                                            <i class="bi bi-pencil-square"></i> Edit
-                                        </a>
-                                        <button type="button" class="btn btn-sm btn-danger"
-                                                onclick="confirmDelete(@itemtype.Id)">
-                                            <i class="bi bi-trash"></i> Delete
-                                        </button>
-
-                                    </td>
+                                <tr>
+                                    <td colspan="4" class="text-center text-muted py-3">No item types found.</td>
                                 </tr>
-                                i++;
                             }
-
-                        }
-                    </tbody>
-                </table>
+                            else
+                            {
+                                int i = 1;
+                                foreach (var itemtype in Model)
+                                {
+                                    <tr class="align-middle text-center">
+                                        <td>@i</td>
+                                        <td>@itemtype.ItemtypeName</td>
+                                        <td>@itemtype.Note</td>
+                                        <td>
+                                            <a asp-action="Edit" asp-route-id="@itemtype.Id" class="btn btn-sm btn-primary me-1">
+                                                <i class="bi bi-pencil-square"></i> Edit
+                                            </a>
+                                            <button type="button" class="btn btn-sm btn-danger" onclick="confirmDelete(@itemtype.Id)">
+                                                <i class="bi bi-trash"></i> Delete
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    i++;
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
 @section Scripts {
-    @* <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> *@
+   
     <script>
+        // SweetAlert success message
         @if (TempData["SuccessMessage"] != null)
         {
-                    <text>
-                        Swal.fire({
-                            title: "ITemtype..!",
-                            text: "@TempData["SuccessMessage"]",
-                            icon: "success",
-                            confirmButtonText: "OK"
-                        });
-                    </text>
+                <text>
+                Swal.fire({
+                    title: "ItemType..!",
+                    text: "@TempData["SuccessMessage"]",
+                    icon: "success",
+                    confirmButtonText: "OK"
+                });
+                </text>
         }
 
-        function showSuccess() {
-            Swal.fire({
-                title: "Good job!",
-                text: "You clicked the button!",
-                icon: "success",
-                confirmButtonText: "OK"
-            });
-        }
-    </script>
-    <script>
+        // Delete confirmation
         function confirmDelete(id) {
             Swal.fire({
-                title: "Are you sure You Want to Delete this..?",
-                // text: "You won't be able to revert this!",
-                icon: "question",
+                title: "Are you sure you want to delete this?",
+                icon: "warning",
                 showCancelButton: true,
                 confirmButtonColor: "#3085d6",
                 cancelButtonColor: "#d33",
                 confirmButtonText: "Delete"
             }).then((result) => {
                 if (result.isConfirmed) {
-                    // Submit delete form via AJAX or redirect
-                    // Option 1: Redirect to Delete action
                     window.location.href = '/ItemType/Delete/' + id;
-
-                    // Option 2: Show success (if using AJAX)
-                    // Swal.fire({
-                    //     title: "Deleted!",
-                    //     text: "Your unit has been deleted.",
-                    //     icon: "success"
-                    // });
                 }
             });
         }
+
+        // Search filter
+        document.addEventListener("DOMContentLoaded", function () {
+            const searchInput = document.getElementById("itemTypeSearch");
+            const table = document.getElementById("itemTypeTable");
+            if (!searchInput || !table) return;
+
+            searchInput.addEventListener("keyup", function () {
+                const filter = searchInput.value.toLowerCase();
+                const rows = table.querySelectorAll("tbody tr");
+                rows.forEach(row => {
+                    const text = row.textContent.toLowerCase();
+                    row.style.display = text.includes(filter) ? "" : "none";
+                });
+            });
+        });
+
+        // Export to Excel
+        function exportExcelItemTypes() {
+            const table = document.getElementById("itemTypeTable");
+            const wb = XLSX.utils.table_to_book(table, { sheet: "ItemTypes" });
+            XLSX.writeFile(wb, "ItemTypes.xlsx");
+        }
+
+        // Export to PDF
+        const { jsPDF } = window.jspdf;
+        function exportPDFItemTypes() {
+            const doc = new jsPDF();
+            doc.setFontSize(16);
+            doc.text("ItemType List", 14, 15);
+
+            doc.autoTable({
+                html: document.getElementById("itemTypeTable"),
+                startY: 25,
+                theme: "striped",
+                headStyles: { fillColor: [0, 123, 255] },
+                styles: { font: "helvetica", fontSize: 10 } // Replace with Khmer font if needed
+            });
+
+            doc.save("ItemTypes.pdf");
+        }
     </script>
 }
-

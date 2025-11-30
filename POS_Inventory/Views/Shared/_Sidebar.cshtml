@@ -1,252 +1,199 @@
 ﻿<!--begin::Sidebar-->
 <aside class="app-sidebar bg-body-secondary shadow" data-bs-theme="dark">
 
-    <!--begin::Sidebar Brand-->
     <div class="sidebar-brand">
         <a asp-controller="Home" asp-action="Index" class="brand-link">
-            <img src="~/assets/img/AdminLTELogo.png"
-                 alt="AdminLTE Logo"
-                 class="brand-image opacity-75 shadow" />
-            <span class="brand-text fw-light">App Inventory</span>
+            <img src="~/assets/img/AdminLTELogo.png" alt="POS Logo" class="brand-image opacity-75 shadow" />
+            <span class="brand-text fw-light">POS</span>
         </a>
     </div>
-    <!--end::Sidebar Brand-->
-    <!--begin::Sidebar Wrapper-->
-    <div class="sidebar-wrapper">
-        <nav class="mt-2">
-            <ul class="nav sidebar-menu flex-column"
-                data-lte-toggle="treeview" data-accordion="false">
+
+    <div class="sidebar-wrapper d-flex flex-column">
+        <nav class="mt-2 flex-grow-1">
+            <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" data-accordion="false">
+                @{
+                    var controller = (ViewContext.RouteData.Values["controller"]?.ToString() ?? "").ToLower();
+                    var action = (ViewContext.RouteData.Values["action"]?.ToString() ?? "").ToLower();
+                }
 
                 <!-- Dashboard -->
                 <li class="nav-item">
-                    <a asp-controller="Home" asp-action="Index"
-                       class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Home" ? "active" : "")">
+                    <a asp-controller="Home" asp-action="Index" onclick="location.reload();"
+                       class="nav-link @(controller == "home" ? "active" : "")">
                         <i class="nav-icon bi bi-speedometer"></i>
                         <p>Dashboard</p>
                     </a>
                 </li>
 
-                @* Detect current controller *@
-                @{
-                    var current = (ViewContext.RouteData.Values["controller"]?.ToString() ?? "").ToLower();
-                }
+                <!-- Products -->
+                <li class="nav-item @(controller == "product" ? "menu-open" : "")">
+                    <a href="#" class="nav-link @(controller == "product" ? "active" : "")">
+                        <i class="nav-icon bi bi-box-fill"></i>
+                        <p>Products <i class="nav-arrow bi bi-chevron-right"></i></p>
+                    </a>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Product" asp-action="Create"
+                               onclick="location.reload();"
+                               class="nav-link @(controller == "product" && action == "create" ? "active" : "")">
+                                <i class="nav-icon bi bi-plus-circle"></i>
+                                <p>Add Product</p>
+                            </a>
+                        </li>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Product" asp-action="Index"
+                               onclick="location.reload();"
+                               class="nav-link @(controller == "product" && action != "create" ? "active" : "")">
+                                <i class="nav-icon bi bi-list-ul"></i>
+                                <p>List Products</p>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
 
                 <!-- Categories -->
-                <li class="nav-item @(new[] { "unit", "itemtype", "item" }.Contains(current) ? "menu-open" : "")">
-                    <a href="#" class="nav-link @(new[] { "unit", "itemtype", "item" }.Contains(current) ? "active" : "")">
-                        <i class="nav-icon bi bi-grid"></i>
+                <li class="nav-item @((controller == "itemtype" || controller == "item") ? "menu-open" : "")">
+                    <a href="#" class="nav-link @((controller == "itemtype" || controller == "item") ? "active" : "")">
+                        <i class="nav-icon bi bi-grid-3x3-gap"></i>
                         <p>
                             Categories
                             <i class="nav-arrow bi bi-chevron-right"></i>
                         </p>
                     </a>
-
                     <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="Unit" asp-action="Index"
-                               class="nav-link @(current == "unit" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Unit</p>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="ItemType" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "itemtype" ? "active" : "")">
+                                <i class="nav-icon bi bi-tag"></i>
+                                <p>Categories</p>
                             </a>
                         </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="ItemType" asp-action="Index"
-                               class="nav-link @(current == "itemtype" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Item Type</p>
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="Item" asp-action="Index"
-                               class="nav-link @(current == "item" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Item</p>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Item" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "item" ? "active" : "")">
+                                <i class="nav-icon bi bi-tags"></i>
+                                <p>Subcategories</p>
                             </a>
                         </li>
                     </ul>
                 </li>
 
-                <!-- Product -->
-                <li class="nav-item @(current == "product" ? "menu-open" : "")">
-                    <a href="#" class="nav-link @(current == "product" ? "active" : "")">
-                        <i class="nav-icon bi bi-palette"></i>
-                        <p>
-                            Product
-                            <i class="nav-arrow bi bi-chevron-right"></i>
-                        </p>
+                <!-- Purchases -->
+                <li class="nav-item @(controller == "purchase" ? "menu-open" : "")">
+                    <a href="#" class="nav-link @(controller == "purchase" ? "active" : "")">
+                        <i class="nav-icon bi bi-truck"></i>
+                        <p>Purchases <i class="nav-arrow bi bi-chevron-right"></i></p>
                     </a>
-
                     <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="Product" asp-action="Create"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Create" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Add Product</p>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Purchase" asp-action="Create" onclick="location.reload();"
+                               class="nav-link @(controller == "purchase" && action == "create" ? "active" : "")">
+                                <i class="nav-icon bi bi-cart-plus"></i>
+                                <p>New Purchase</p>
                             </a>
                         </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="Product" asp-action="Index"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>List Product</p>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Purchase" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "purchase" && action != "create" ? "active" : "")">
+                                <i class="nav-icon bi bi-receipt"></i>
+                                <p>Purchase List</p>
                             </a>
                         </li>
                     </ul>
                 </li>
 
-                <!-- Supplier -->
-                <li class="nav-item @(current == "supplier" ? "menu-open" : "")">
-                    <a href="#" class="nav-link @(current == "supplier" ? "active" : "")">
-                        <i class="nav-icon bi bi-people"></i>
-                        <p>
-                            Supplier
-                            <i class="nav-arrow bi bi-chevron-right"></i>
-                        </p>
-                    </a>
-
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="Supplier" asp-action="Create"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Create" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Add Supplier</p>
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="Supplier" asp-action="Index"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>List Supplier</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-
-                <!-- Purchase -->
-                <li class="nav-item @(current == "purchase" ? "menu-open" : "")">
-                    <a href="#" class="nav-link @(current == "purchase" ? "active" : "")">
-                        <i class="nav-icon bi bi-cart-check"></i>
-                        <p>
-                            Purchase
-                            <i class="nav-arrow bi bi-chevron-right"></i>
-                        </p>
-                    </a>
-
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="Purchase" asp-action="Create"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Create" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Add Purchase</p>
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="Purchase" asp-action="Index"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>List Purchase</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-
-                <!-- Stock -->
-                <li class="nav-item @(current == "stock" ? "menu-open" : "")">
-                    <a href="#" class="nav-link @(current == "stock" ? "active" : "")">
-                        <i class="nav-icon bi bi-box-seam"></i>
-                        <p>
-                            Stock
-                            <i class="nav-arrow bi bi-chevron-right"></i>
-                        </p>
-                    </a>
-
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="Stock" asp-action="Create"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Create" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Add Stock</p>
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="Stock" asp-action="Index"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>List Stock</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-
-                <!-- Customers -->
-                <li class="nav-item @(current == "customer" ? "menu-open" : "")">
-                    <a href="#" class="nav-link @(current == "customer" ? "active" : "")">
-                        <i class="nav-icon bi bi-people"></i>
-                        <p>
-                            Customers
-                            <i class="nav-arrow bi bi-chevron-right"></i>
-                        </p>
-                    </a>
-
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="Customer" asp-action="Create"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Create" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Add Customer</p>
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="Customer" asp-action="Index"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>List Customers</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
                 <!-- Sales -->
-                <li class="nav-item @(current == "order" ? "menu-open" : "")">
-                    <a href="#" class="nav-link @(current == "order" ? "active" : "")">
-                        <i class="bi bi-journal-check"></i>
-
-
-                        <p>
-                            Order
-                            <i class="nav-arrow bi bi-chevron-right"></i>
-                        </p>
+                <li class="nav-item @(controller == "order" ? "menu-open" : "")">
+                    <a href="#" class="nav-link @(controller == "order" ? "active" : "")">
+                        <i class="nav-icon bi bi-cart-check"></i>
+                        <p>Sales <i class="nav-arrow bi bi-chevron-right"></i></p>
                     </a>
-
                     <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a asp-controller="Order" asp-action="Create"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Create" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>Add Order</p>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Order" asp-action="Create" onclick="location.reload();"
+                               class="nav-link @(controller == "order" && action == "create" ? "active" : "")">
+                                <i class="nav-icon bi bi-bag-plus"></i>
+                                <p>Add Sale</p>
                             </a>
                         </li>
-
-                        <li class="nav-item">
-                            <a asp-controller="Order" asp-action="Index"
-                               class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")">
-                                <i class="nav-icon bi bi-circle"></i>
-                                <p>List Order</p>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Order" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "order" && action != "create" ? "active" : "")">
+                                <i class="nav-icon bi bi-bag-check"></i>
+                                <p>Sales List</p>
                             </a>
                         </li>
                     </ul>
+                </li>
+
+                <!-- People -->
+                <li class="nav-item @((controller == "supplier" || controller == "customer") ? "menu-open" : "")">
+                    <a href="#" class="nav-link @((controller == "supplier" || controller == "customer") ? "active" : "")">
+                        <i class="nav-icon bi bi-people"></i>
+                        <p>People <i class="nav-arrow bi bi-chevron-right"></i></p>
+                    </a>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Supplier" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "supplier" ? "active" : "")">
+                                <i class="nav-icon bi bi-truck"></i>
+                                <p>Suppliers</p>
+                            </a>
+                        </li>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Customer" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "customer" ? "active" : "")">
+                                <i class="nav-icon bi bi-person-heart"></i>
+                                <p>Customers</p>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <!-- Settings -->
+                <li class="nav-item @(controller == "unit" || controller == "settings" ? "menu-open" : "")">
+                    <a href="#" class="nav-link @(controller == "unit" || controller == "settings" ? "active" : "")">
+                        <i class="nav-icon bi bi-gear-wide-connected"></i>
+                        <p>Settings <i class="nav-arrow bi bi-chevron-right"></i></p>
+                    </a>
+                    <ul class="nav nav-treeview">
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Unit" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "unit" ? "active" : "")">
+                                <i class="nav-icon bi bi-rulers"></i>
+                                <p>Units</p>
+                            </a>
+                        </li>
+                        <li class="nav-item" style="margin-left:20px">
+                            <a asp-controller="Settings" asp-action="Index" onclick="location.reload();"
+                               class="nav-link @(controller == "settings" ? "active" : "")">
+                                <i class="nav-icon bi bi-sliders"></i>
+                                <p>General Settings</p>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <!-- Reports -->
+                <li class="nav-item">
+                    <a asp-controller="Report" asp-action="Index" onclick="location.reload();"
+                       class="nav-link @(controller == "report" ? "active" : "")">
+                        <i class="nav-icon bi bi-graph-up"></i>
+                        <p>Reports</p>
+                    </a>
                 </li>
 
             </ul>
         </nav>
-    </div>
-    <!--end::Sidebar Wrapper-->
 
+        <!-- Refresh Button at Bottom -->
+        <div class="p-4 border-top border-light text-center" style="display:none>
+            <button type="button" onclick="location.reload();"
+                    class="btn btn-primary btn-lg w-100 shadow-sm">
+                <i class="bi bi-arrow-repeat me-2"></i>
+                Refresh Page
+            </button>
+        </div>
+    </div>
 </aside>
 <!--end::Sidebar-->

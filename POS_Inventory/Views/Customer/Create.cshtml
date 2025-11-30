@@ -1,81 +1,140 @@
 ﻿@model POS_Inventory.Models.Customer
 
-<section class="container-fluid mt-2 col-md-12">
-    <div class="container ">
-  
-            <div class="card card-primary card-outline mb-4">
+@{
+    ViewData["Title"] = "Create Customer";
+    Layout = "_Layout";
+}
+
+<style>
+    /* Card style */
+    .customer-card {
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+
+        .customer-card .card-title {
+            font-weight: 600;
+        }
+
+    /* Form controls */
+    .form-control,
+    .form-select,
+    textarea.form-control {
+        border-radius: 8px;
+        padding: 10px 14px;
+        font-size: 15px;
+    }
+
+    textarea.form-control {
+        resize: none;
+    }
+
+    /* Buttons */
+    .btn {
+        border-radius: 8px;
+        padding: 10px 18px;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+
+    .btn-success:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(25,135,84,0.3);
+    }
+
+    .btn-secondary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(108,117,125,0.2);
+    }
+</style>
+
+<div class="content-wrapper mt-3">
+    <section class="content-header mb-3">
+        <div class="container-fluid">
+            <h3 class="text-primary">
+                <i class="bi bi-person-plus me-2"></i> Create Customer
+            </h3>
+        </div>
+    </section>
+
+    <section class="content">
+        <div class="container-fluid col-md-12">
+            <div class="card card-primary card-outline mb-4 customer-card">
+
                 <div class="card-header">
-                    <div class="card-title"> <i class="bi bi-box-seam me-2"></i>Customer Detail </div>
+                    <div class="card-title">
+                        <i class="bi bi-people me-2 text-success"></i>Customer Details
+                    </div>
                 </div>
-                <form asp-controller="Customer" asp-action="Create" method="post">
-                    <div class="card-body">
 
-                        <!-- Row: Name + Gender -->
-                        <div class="row g-3">
-                            <div class="col-md-6">
-                                <label asp-for="Name" class="form-label">Name<span class="text-danger fw-bold">*</span></label>
-                                <input asp-for="Name" class="form-control" placeholder="Enter Your Name..!" />
-                                <span asp-validation-for="Name" class="text-danger">
+                <form asp-controller="Customer" asp-action="Create" method="post" class="card-body">
 
-                                </span>
-                            </div>
-
-                            <div class="col-md-6">
-                                <label asp-for="Gender" class="form-label">Gender<span class="text-danger fw-bold">*</span></label>
-                                <select asp-for="Gender" class="form-select">
-                                    <option value="">-- Select Gender --</option>
-                                    <option value="Male">Male</option>
-                                    <option value="Female">Female</option>
-                                </select>
-                                <span asp-validation-for="Gender" class="text-danger"></span>
-                            </div>
+                    <!-- Row: Name + Gender -->
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label asp-for="Name" class="form-label fw-semibold">
+                                Name <span class="text-danger fw-bold">*</span>
+                            </label>
+                            <input asp-for="Name" class="form-control" placeholder="Enter your name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
                         </div>
 
-                        <!-- Row: Phone + Email -->
-                        <div class="row g-3 mt-3">
-                            <div class="col-md-6">
-                                <label asp-for="Phone" class="form-label">Phone<span class="text-danger fw-bold">*</span></label>
-                                <input asp-for="Phone" class="form-control" placeholder="Enter your phone...!" />
-                                <span asp-validation-for="Phone" class="text-danger">
-
-                                </span>
-                            </div>
-
-                            <div class="col-md-6">
-                                <label asp-for="Email" class="form-label">Email<span class="text-danger fw-bold">*</span></label>
-                                <input asp-for="Email" class="form-control" placeholder="Enter your email..!" />
-                                <span asp-validation-for="Email" class="text-danger">
-
-                                </span>
-                            </div>
+                        <div class="col-md-6">
+                            <label asp-for="Gender" class="form-label fw-semibold">
+                                Gender <span class="text-danger fw-bold">*</span>
+                            </label>
+                            <select asp-for="Gender" class="form-select">
+                                <option value="">-- Select Gender --</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                            <span asp-validation-for="Gender" class="text-danger"></span>
                         </div>
-
-                        <!-- Row: Address -->
-                        <div class="mb-3 mt-3">
-                            <label asp-for="Address" class="form-label">Address<span class="text-danger fw-bold">*</span></label>
-                            <textarea asp-for="Address" class="form-control" rows="3" placeholder="Enter your address"></textarea>
-                            <span asp-validation-for="Address" class="text-danger">
-
-                            </span>
-                        </div>
-
                     </div>
 
-                    <!-- Card Footer -->
+                    <!-- Row: Phone + Email -->
+                    <div class="row g-3 mt-3">
+                        <div class="col-md-6">
+                            <label asp-for="Phone" class="form-label fw-semibold">
+                                Phone <span class="text-danger fw-bold">*</span>
+                            </label>
+                            <input asp-for="Phone" class="form-control" placeholder="Enter phone number" />
+                            <span asp-validation-for="Phone" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Email" class="form-label fw-semibold">
+                                Email <span class="text-danger fw-bold">*</span>
+                            </label>
+                            <input asp-for="Email" type="email" class="form-control" placeholder="Enter email" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <!-- Row: Address -->
+                    <div class="mb-3 mt-3">
+                        <label asp-for="Address" class="form-label fw-semibold">
+                            Address <span class="text-danger fw-bold">*</span>
+                        </label>
+                        <textarea asp-for="Address" class="form-control" rows="3" placeholder="Enter your address"></textarea>
+                        <span asp-validation-for="Address" class="text-danger"></span>
+                    </div>
+
+                    <!-- Buttons -->
                     <div class="card-footer d-flex justify-content-start">
                         <button type="submit" class="btn btn-success me-2">
-                            <i class="bi bi-check-circle"></i> Save
+                            <i class="bi bi-check-circle me-1"></i> Save
                         </button>
                         <a asp-action="Index" class="btn btn-secondary">
-                            <i class="bi bi-x-circle"></i> Cancel
+                            <i class="bi bi-x-circle me-1"></i> Cancel
                         </a>
                     </div>
+
                 </form>
             </div>
-           
         </div>
-  
-</section>
+    </section>
+</div>
 
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />

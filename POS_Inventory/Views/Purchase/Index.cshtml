@@ -4,21 +4,76 @@
     Layout = "_Layout";
 }
 
+<!-- Optional Custom CSS -->
+<style>
+    .app-content-header {
+        transition: all 0.3s;
+    }
+
+        .app-content-header h2 {
+            transition: transform 0.3s, color 0.3s;
+        }
+
+            .app-content-header h2:hover {
+                transform: translateX(5px);
+                color: #198754; /* darker green on hover */
+            }
+
+    .btn-lg {
+        min-width: 160px;
+    }
+
+    .export-btns button {
+        min-width: 120px;
+    }
+
+    #purchaseSearch {
+        border-radius: 8px;
+        padding: 12px 15px;
+        font-size: 15px;
+    }
+</style>
+
 <div class="content-wrapper">
 
-    <!-- Page Header -->
-    <div class="app-content-header ">
+   
+    <!-- Purchases Page Header with Search & Export -->
+    <div class="app-content-header my-3 p-3 bg-white rounded-3 shadow-sm border-start border-4 border-success">
         <div class="container-fluid">
             <div class="row align-items-center justify-content-between">
-                <div class="col-md-6">
-                    <h2 class="mb-0 text-primary"><i class="bi bi-cart-check me-2"></i> Purchases</h2>
-                    <p class="text-muted mt-1">Manage all your Purchases here</p>
+
+                <!-- Title & Subtitle -->
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h2 class="mb-1 text-success fw-bold">
+                        <i class="bi bi-cart-check me-2"></i> Purchases
+                    </h2>
+                    <p class="text-muted mb-0">Manage all your purchases here</p>
                 </div>
-                <div class="col-md-6 text-md-end mt-0 mt-md-0">
-                    <a asp-action="Create" class="btn btn-success btn-lg">
+
+                <!-- Actions & Export Buttons -->
+                <div class="col-md-6 d-flex flex-column flex-md-row justify-content-md-end align-items-start align-items-md-center gap-2">
+                    <!-- Add Purchase Button -->
+                    <a asp-action="Create" class="btn btn-success btn-lg shadow-sm">
                         <i class="bi bi-plus-circle me-1"></i> Add Purchase
                     </a>
+
+                    <!-- Export Buttons -->
+                    <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-outline-success shadow-sm px-3 py-2" onclick="exportExcelPurchases()">
+                            <i class="bi bi-file-earmark-spreadsheet me-1"></i> Excel
+                        </button>
+                        <button type="button" class="btn btn-danger shadow-sm px-3 py-2" onclick="exportPDFPurchases()">
+                            <i class="bi bi-file-earmark-pdf me-1"></i> PDF
+                        </button>
+                    </div>
                 </div>
+
+                <!-- Search Input -->
+                <div class="col-12 mt-3">
+                    <input type="text" id="purchaseSearch" class="form-control form-control-lg"
+                           placeholder="🔍 Search by supplier, product, date, etc..." />
+                </div>
+
             </div>
         </div>
     </div>
@@ -33,7 +88,8 @@
                 </div>
                 <div class="card-body p-0">
                     <div class="table-responsive">
-                        <table class="table table-hover table-bordered align-middle mb-0">
+                        <!-- Add id="purchaseTable" for JS functions -->
+                        <table id="purchaseTable" class="table table-hover table-bordered align-middle mb-0">
                             <thead class="table-dark text-white text-center">
                                 <tr>
                                     <th style="width: 150px;">Supplier</th>
@@ -51,7 +107,6 @@
                                     <tr>
                                         <td class="text-center fw-semibold">@item.Supplier?.Name</td>
                                         <td class="text-center">@item.Product?.Name</td>
-
                                         <td class="text-center">@item.Quantity</td>
                                         <td class="text-center text-success fw-bold">$@item.Price.ToString("0.00")</td>
                                         <td class="text-center">@item.PurchaseDate.ToString("yyyy-MM-dd")</td>
@@ -63,7 +118,6 @@
                                             <button onclick="confirmDelete(@item.Id)" class="btn btn-danger btn-sm">
                                                 <i class="bi bi-trash"></i>
                                             </button>
-
                                         </td>
                                     </tr>
                                 }
@@ -115,6 +169,46 @@
                 }
             });
         }
+         // Search filter
+        document.addEventListener("DOMContentLoaded", function () {
+            const searchInput = document.getElementById("purchaseSearch");
+            const table = document.getElementById("purchaseTable"); // Make sure your <table> has id="purchaseTable"
+            if (!searchInput || !table) return;
 
+            searchInput.addEventListener("keyup", function () {
+                const filter = searchInput.value.toLowerCase();
+                const rows = table.querySelectorAll("tbody tr");
+
+                rows.forEach(row => {
+                    const text = row.textContent.toLowerCase();
+                    row.style.display = text.includes(filter) ? "" : "none";
+                });
+            });
+        });
+
+        // Export to Excel
+        function exportExcelPurchases() {
+            const table = document.getElementById("purchaseTable");
+            const wb = XLSX.utils.table_to_book(table, { sheet: "Purchases" });
+            XLSX.writeFile(wb, "Purchases.xlsx");
+        }
+
+        // Export to PDF
+        const { jsPDF } = window.jspdf;
+        function exportPDFPurchases() {
+            const doc = new jsPDF();
+            doc.setFontSize(16);
+            doc.text("តារាងការទិញ (Purchases List)", 14, 15);
+
+            doc.autoTable({
+                html: document.getElementById("purchaseTable"),
+                startY: 25,
+                theme: "striped",
+                headStyles: { fillColor: [25, 135, 84] },
+                styles: { font: "helvetica", fontSize: 10 } // change font to Khmer when loaded
+            });
+
+            doc.save("Purchases.pdf");
+        }
     </script>
 }

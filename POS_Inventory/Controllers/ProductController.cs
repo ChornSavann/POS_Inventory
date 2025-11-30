@@ -20,47 +20,46 @@ namespace POS_Inventory.Controllers
             _env = env;
         }
 
-        //public IActionResult Index(int? page)
-        //{
-        //    int pageSize = 4; // items per page
-        //    int pageNumber = page ?? 1;
-
-        //    var products = _context.Products
-        //        .Include(p => p.ItemType)
-        //        .Include(p => p.Unit)
-        //        .Include(p => p.Purchases) // load purchases
-        //        .OrderByDescending(p => p.Id);
-
-        //    return View(products.ToPagedList(pageNumber, pageSize));
-        //}
-
-
-
-        // GET: Product
-        public IActionResult Index(string search, int page = 1)
+      
+        public IActionResult Index(int? page)
         {
-            int pageSize = 3;
+            int pageSize = 4; // items per page
+            int pageNumber = page ?? 1;
 
-            var query = _context.Products
+            var products = _context.Products
                 .Include(p => p.ItemType)
                 .Include(p => p.Unit)
-                .Include(p => p.Purchases)
-                .AsQueryable();
+                .Include(p => p.Purchases) // load purchases
+                .OrderByDescending(p => p.Id);
 
-            if (!string.IsNullOrEmpty(search))
-            {
-                search = search.Trim(); // important
-                query = query.Where(p => p.Name.Contains(search));
-            }
-
-            var products = query
-                .OrderBy(p => p.Name)
-                .ToPagedList(page, pageSize);
-
-            ViewBag.Search = search;
-
-            return View(products);
+            return View(products.ToPagedList(pageNumber, pageSize));
         }
+
+        // GET: Product
+        //public IActionResult Index(string search, int page = 1)
+        //{
+        //    int pageSize = 3;
+
+        //    var query = _context.Products
+        //        .Include(p => p.ItemType)
+        //        .Include(p => p.Unit)
+        //        .Include(p => p.Purchases)
+        //        .AsQueryable();
+
+        //    if (!string.IsNullOrEmpty(search))
+        //    {
+        //        search = search.Trim(); // important
+        //        query = query.Where(p => p.Name.Contains(search));
+        //    }
+
+        //    var products = query
+        //        .OrderBy(p => p.Name)
+        //        .ToPagedList(page, pageSize);
+
+        //    ViewBag.Search = search;
+
+        //    return View(products);
+        //}
 
 
         //public IActionResult Index()
@@ -120,7 +119,7 @@ namespace POS_Inventory.Controllers
                 await _context.AddAsync(product);
                 await _context.SaveChangesAsync();
 
-                TempData["SuccessMessage"] = "Product created successfully!";
+                TempData["success"] = "Product created successfully!";
                 return RedirectToAction(nameof(Index));
             }
 
@@ -224,7 +223,7 @@ namespace POS_Inventory.Controllers
                 _context.Update(existingProduct);
                 await _context.SaveChangesAsync();
 
-                TempData["SuccessMessage"] = "Product and purchase quantities updated successfully!";
+                TempData["success"] = "Product and purchase quantities updated successfully!";
                 return RedirectToAction(nameof(Index));
             }
 
@@ -239,7 +238,7 @@ namespace POS_Inventory.Controllers
 
             if (product == null)
             {
-                TempData["ErrorMessage"] = "Product not found!";
+                TempData["error"] = "Product not found!";
                 return RedirectToAction(nameof(Index));
             }
 
@@ -256,7 +255,7 @@ namespace POS_Inventory.Controllers
             _context.Products.Remove(product); // Explicitly use DbSet
             await _context.SaveChangesAsync();
 
-            TempData["SuccessMessage"] = "Product deleted successfully!";
+            TempData["success"] = "Product deleted successfully!";
             return RedirectToAction(nameof(Index));
         }
 

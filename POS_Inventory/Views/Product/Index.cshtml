@@ -1,6 +1,5 @@
 ﻿@model IPagedList<Product>
 
-@using Azure.Core
 @using X.PagedList
 @using X.PagedList.Mvc.Core
 
@@ -9,58 +8,84 @@
     Layout = "_Layout";
 }
 
+<style>
+    /* Header & hover */
+    .app-content-header {
+        transition: all 0.3s;
+    }
+
+        .app-content-header h2 {
+            transition: 0.3s;
+        }
+
+            .app-content-header h2:hover {
+                transform: translateX(5px);
+                color: #0d6efd;
+            }
+
+    /* Export buttons spacing */
+    .export-btns button {
+        min-width: 120px;
+    }
+
+    /* Search input styling */
+    #productSearch {
+        border-radius: 8px;
+        padding: 12px 15px;
+        font-size: 15px;
+    }
+
+    /* Table image styling */
+    .table-responsive img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 6px;
+        border: 1px solid #ddd;
+    }
+</style>
+
 <div class="content-wrapper">
+
     <!-- Header Section -->
-    <div class="app-content-header my-3">
+    <div class="app-content-header my-3 p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary">
         <div class="container-fluid">
-            <div class="card shadow-sm border-0 p-3 rounded-3">
-                <div class="row align-items-center justify-content-between">
+            <div class="row align-items-center justify-content-between">
 
-                    <!-- Title -->
-                    <div class="col-md-6">
-                        <h2 class="fw-bold text-primary mb-0">
-                            <i class="bi bi-box-seam me-2"></i> Product List
-                        </h2>
-                        <p class="text-muted mt-1 mb-0">
-                            Manage all your products here
-                        </p>
+                <!-- Title -->
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h2 class="fw-bold text-primary mb-1">
+                        <i class="bi bi-box-seam me-2"></i> Product List
+                    </h2>
+                    <p class="text-muted mb-0">Manage all your products here</p>
+                </div>
+
+                <!-- Actions & Export Buttons -->
+                <div class="col-md-6 d-flex flex-column flex-md-row justify-content-md-end align-items-start align-items-md-center gap-2">
+                    <a asp-action="Create" class="btn btn-success shadow-sm px-3 py-2">
+                        <i class="bi bi-plus-circle me-1"></i> Add New Product
+                    </a>
+                    <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-outline-success shadow-sm px-3 py-2" onclick="exportExcel()">
+                            <i class="bi bi-file-earmark-spreadsheet me-1"></i> Excel
+                        </button>
+                        <button type="button" class="btn btn-danger shadow-sm px-3 py-2" onclick="exportPDF()">
+                            <i class="bi bi-file-earmark-pdf me-1"></i> Export PDF
+                        </button>
                     </div>
+                </div>
 
-                    <!-- Add Button -->
-                    <div class="col-md-6 text-md-end mt-3 mt-md-0">
-                        <a asp-action="Create" class="btn btn-success shadow-sm px-3 py-2">
-                            <i class="bi bi-plus-circle me-1"></i> Add New Product
-                        </a>
-                    </div>
-
+                <!-- Search Input -->
+                <div class="col-12 mt-3">
+                    <input type="text" id="productSearch" class="form-control form-control"
+                           placeholder="🔍 Search by product name, type, unit, etc..." />
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Search Section -->
-    <div class="container-fluid">
-        <div class="card shadow-sm border-0 p-1 rounded-3 mb-1">
-            <form asp-action="Index" method="get" class="d-flex">
-
-                <!-- Search Input -->
-                <input type="search"
-                       name="search"
-                       class="form-control-lg me-2"
-                       placeholder="🔍Search product..."
-                       value="@ViewBag.Search" />
-
-                <!-- Search Button -->
-                <button type="submit" class="btn btn-primary px-3">
-                    <i class="fa-solid fa-magnifying-glass me-1"></i> Search
-                </button>
-            </form>
-        </div>
-    </div>
-   
-    <!-- Main Content -->
+    <!-- Products Table -->
     <section class="content mt-1" style="font-size:15px;">
-       
         <div class="container-fluid">
             <div class="card border-0 shadow-sm">
                 <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
@@ -70,7 +95,7 @@
 
                 <div class="card-body p-0">
                     <div class="table-responsive">
-                        <table class="table table-hover align-middle mb-0">
+                        <table id="productTable" class="table table-hover align-middle mb-0">
                             <thead class="table-primary text-center">
                                 <tr>
                                     <th>#</th>
@@ -94,10 +119,7 @@
                                         <tr>
                                             <td class="text-center">@index</td>
                                             <td class="text-center">
-                                                <img src="@(string.IsNullOrEmpty(item.ImagePath) ? Url.Content("~/images/no-image.png") : item.ImagePath)"
-                                                     alt="Product Image"
-                                                     class="rounded border shadow-sm"
-                                                     style="width: 60px; height: 60px; object-fit: cover;" />
+                                                <img src="@(string.IsNullOrEmpty(item.ImagePath) ? Url.Content("~/images/no-image.png") : item.ImagePath)" />
                                             </td>
                                             <td class="fw-bold text-center">@item.Name</td>
                                             <td class="text-center text-success">@item.Purchases?.Sum(p => p.Quantity)</td>
@@ -118,12 +140,11 @@
                                                             data-product-id="@item.Id">
                                                         <i class="bi bi-eye"></i>
                                                     </button>
-                                                    <a asp-action="Edit" asp-route-id="@item.Id"
-                                                       class="btn btn-sm btn-warning text-white" title="Edit Product">
+                                                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning text-white">
                                                         <i class="bi bi-pencil-square"></i>
                                                     </a>
                                                     <button type="button" class="btn btn-sm btn-danger"
-                                                            onclick="confirmDelete(@item.Id)" title="Delete Product">
+                                                            onclick="confirmDelete(@item.Id)">
                                                         <i class="bi bi-trash"></i>
                                                     </button>
                                                 </div>
@@ -146,29 +167,22 @@
 
                     <!-- Pagination -->
                     <div class="d-flex justify-content-center mt-4">
-                        @Html.PagedListPager(
-                        Model,
-                        page => Url.Action("Index", new { page }),
-                                                new X.PagedList.Mvc.Core.PagedListRenderOptions
-                                                {
-                                                    UlElementClasses = new[] { "pagination", "pagination-sm" },
-                                                    LiElementClasses = new[] { "page-item" },
-                                                    PageClasses = new[] { "page-link" },
-
-                                                    DisplayLinkToFirstPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
-                                                    DisplayLinkToLastPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
-                                                    DisplayLinkToPreviousPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
-                                                    DisplayLinkToNextPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
-
-                                                    LinkToPreviousPageFormat = "<i class='bi bi-chevron-left'></i>",
-                                                    LinkToNextPageFormat = "<i class='bi bi-chevron-right'></i>",
-                                                    LinkToFirstPageFormat = "<i class='bi bi-chevron-double-left'></i>",
-                                                    LinkToLastPageFormat = "<i class='bi bi-chevron-double-right'></i>",
-
-                                                    MaximumPageNumbersToDisplay = 5,
-                                                    DisplayEllipsesWhenNotShowingAllPageNumbers = true
-                                                }
-                                                )
+                        @Html.PagedListPager(Model, page => Url.Action("Index", new { page }), new X.PagedList.Mvc.Core.PagedListRenderOptions
+                        {
+                            UlElementClasses = new[] { "pagination", "pagination-sm" },
+                                                LiElementClasses = new[] { "page-item" },
+                                                PageClasses = new[] { "page-link" },
+                                                DisplayLinkToFirstPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
+                                                DisplayLinkToLastPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
+                                                DisplayLinkToPreviousPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
+                                                DisplayLinkToNextPage = X.PagedList.Mvc.Core.PagedListDisplayMode.Always,
+                                                LinkToPreviousPageFormat = "<i class='bi bi-chevron-left'></i>",
+                                                LinkToNextPageFormat = "<i class='bi bi-chevron-right'></i>",
+                                                LinkToFirstPageFormat = "<i class='bi bi-chevron-double-left'></i>",
+                                                LinkToLastPageFormat = "<i class='bi bi-chevron-double-right'></i>",
+                                                MaximumPageNumbersToDisplay = 5,
+                                                DisplayEllipsesWhenNotShowingAllPageNumbers = true
+                                                })
                     </div>
                 </div>
             </div>
@@ -183,22 +197,31 @@
 </div>
 
 @section Scripts {
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
     <script>
-        // Show success message if available
-        @if (TempData["SuccessMessage"] != null)
-        {
-                <text>
-                    Swal.fire({
-                        title: "Success!",
-                        text: "@TempData["SuccessMessage"]",
-                        icon: "success",
-                        confirmButtonText: "OK"
-                    });
-                </text>
-        }
+        // ✅ Toastr Notification Support
+        $(document).ready(function () {
+            @if (TempData["success"] != null)
+            {
+                    <text>toastr.success('@TempData["success"]');</text>
+            }
 
-        // Confirm delete
+            @if (TempData["error"] != null)
+            {
+                    <text>toastr.error('@TempData["error"]');</text>
+            }
+
+            @if (TempData["info"] != null)
+            {
+                    <text>toastr.info('@TempData["info"]');</text>
+            }
+
+            @if (TempData["warning"] != null)
+            {
+                    <text>toastr.warning('@TempData["warning"]');</text>
+            }
+        });
+        // Delete confirmation
         function confirmDelete(id) {
             Swal.fire({
                 title: "Are you sure?",
@@ -213,6 +236,48 @@
                     window.location.href = '/Product/Delete/' + id;
                 }
             });
+        }
+
+        // Search filter
+        document.addEventListener("DOMContentLoaded", function () {
+            const searchInput = document.getElementById("productSearch");
+            const table = document.getElementById("productTable");
+            if (!searchInput || !table) return;
+
+            searchInput.addEventListener("keyup", function () {
+                const filter = searchInput.value.toLowerCase();
+                const rows = table.querySelectorAll("tbody tr");
+
+                rows.forEach(row => {
+                    const text = row.textContent.toLowerCase();
+                    row.style.display = text.includes(filter) ? "" : "none";
+                });
+            });
+        });
+
+        // Export Excel
+        function exportExcel() {
+            const table = document.getElementById("productTable");
+            const wb = XLSX.utils.table_to_book(table, { sheet: "Products" });
+            XLSX.writeFile(wb, "Products.xlsx");
+        }
+
+        // Export PDF
+        const { jsPDF } = window.jspdf;
+        function exportPDF() {
+            const doc = new jsPDF();
+            doc.setFontSize(16);
+            doc.text("តារាងផលិតផល (Product List)", 14, 15);
+
+            doc.autoTable({
+                html: document.getElementById("productTable"),
+                startY: 25,
+                theme: "striped",
+                headStyles: { fillColor: [13, 110, 253] },
+                styles: { font: "helvetica", fontSize: 10 } // replace with 'Battambang' for Khmer
+            });
+
+            doc.save("Products_Khmer.pdf");
         }
     </script>
 }

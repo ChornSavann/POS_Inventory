@@ -1,21 +1,114 @@
 ﻿@model Item
 
+<style>
+    /* Header Styling */
+    .app-content-header {
+        transition: all 0.3s;
+    }
 
+        .app-content-header h2 {
+            transition: color 0.3s, transform 0.3s;
+        }
 
-<section class="content">
-    <div class="container-fluid mt-2">
-        <div class="card shadow-sm mb-4">
-            <div class="card-header text-black">
-                <h5 class="card-title mb-0">Create New Item</h5>
+            .app-content-header h2:hover {
+                color: #198754; /* Green hover */
+                transform: translateX(5px);
+            }
+
+        .app-content-header p {
+            font-size: 0.95rem;
+            color: #6c757d;
+        }
+
+    /* Card Styling */
+    .card {
+        border-radius: 0.5rem;
+        box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.08);
+    }
+
+    .card-header {
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        font-size: 1rem;
+        background-color: #f8f9fa;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    /* Form Inputs */
+    .form-control, .form-select {
+        border-radius: 0.5rem;
+        padding: 0.65rem 0.75rem;
+        font-size: 0.95rem;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #198754;
+            box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+        }
+
+    /* Buttons */
+    .btn-success {
+        border-radius: 0.5rem;
+        font-weight: 500;
+    }
+
+    .btn-secondary {
+        border-radius: 0.5rem;
+    }
+
+    .btn i {
+        vertical-align: middle;
+    }
+
+   
+
+    .form-control, .form-select {
+        font-size: 0.9rem;
+    }
+
+    
+</style>
+
+<div class="content-wrapper">
+
+    <!-- Page Header -->
+    <div class="app-content-header my-3 p-3 bg-white rounded-3 shadow-sm border-start border-4 border-success">
+        <div class="container-fluid">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md-6">
+                    <h2 class="mb-1 text-success fw-bold">
+                        <i class="bi bi-plus-circle me-2"></i> Create New Item
+                    </h2>
+                    <p class="mb-0">Add a new item to the inventory</p>
+                </div>
+                <div class="col-md-6 text-md-end mt-2 mt-md-0">
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left-circle me-1"></i> Back to Items
+                    </a>
+                </div>
             </div>
+        </div>
+    </div>
 
-            <form asp-controller="Item" asp-action="Create" method="post">
-                <div class="card-body">
+    <!-- Form Card -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="card shadow-sm mb-4">
+                <div class="card-header text-dark">
+                    <h5 class="card-title mb-0">
+                        <i class="bi bi-box-seam me-2"></i> Item Details
+                    </h5>
+                </div>
 
-                    <!-- Row: Item Type + Unit -->
+                <form asp-controller="Item" asp-action="Create" method="post" class="p-3">
+                    @Html.AntiForgeryToken()
+
                     <div class="row g-3">
+
+                        <!-- Item Type -->
                         <div class="col-md-6">
-                            <label asp-for="ItemTypeId" class="form-label fw-bold">Item Type <span class="text-danger fw-bold">*</span></label>
+                            <label asp-for="ItemTypeId" class="form-label fw-bold">Item Type <span class="text-danger">*</span></label>
                             <select asp-for="ItemTypeId" class="form-select">
                                 <option value="">-- Select Item Type --</option>
                                 @foreach (var t in ViewBag.ItemTypes)
@@ -26,6 +119,7 @@
                             <span asp-validation-for="ItemTypeId" class="text-danger"></span>
                         </div>
 
+                        <!-- Unit -->
                         <div class="col-md-6">
                             <label asp-for="UnitId" class="form-label fw-bold">Unit</label>
                             <select asp-for="UnitId" class="form-select">
@@ -37,48 +131,46 @@
                             </select>
                             <span asp-validation-for="UnitId" class="text-danger"></span>
                         </div>
-                    </div>
 
-                    <!-- Row: Price + Cost -->
-                    <div class="row g-3 mt-3">
-                        <div class="col-md-6">
+                        <!-- Price -->
+                        <div class="col-md-6 mt-2">
                             <label asp-for="Price" class="form-label fw-bold">Price</label>
                             <input asp-for="Price" class="form-control" />
                             <span asp-validation-for="Price" class="text-danger"></span>
                         </div>
 
-                        <div class="col-md-6">
+                        <!-- Cost -->
+                        <div class="col-md-6 mt-2">
                             <label asp-for="Cost" class="form-label fw-bold">Cost</label>
                             <input asp-for="Cost" class="form-control" />
                             <span asp-validation-for="Cost" class="text-danger"></span>
                         </div>
+
+                        <!-- Note -->
+                        <div class="col-12 mt-3">
+                            <label asp-for="Note" class="form-label fw-bold">Note</label>
+                            <textarea asp-for="Note" class="form-control" rows="3"></textarea>
+                            <span asp-validation-for="Note" class="text-danger"></span>
+                        </div>
+
                     </div>
 
-                    <!-- Note -->
-                    <div class="mb-3 mt-3">
-                        <label asp-for="Note" class="form-label fw-bold">Note</label>
-                        <textarea asp-for="Note" class="form-control" rows="3"></textarea>
-                        <span asp-validation-for="Note" class="text-danger"></span>
+                    <!-- Buttons -->
+                    <div class="mt-4 d-flex justify-content-start">
+                        <button type="submit" class="btn btn-success me-2">
+                            <i class="bi bi-check-circle me-1"></i> Save
+                        </button>
+                        <a asp-action="Index" class="btn btn-secondary">
+                            <i class="bi bi-x-circle me-1"></i> Cancel
+                        </a>
                     </div>
-
-                </div>
-
-                <!-- Card Footer -->
-                <div class="card-footer d-flex justify-content-start">
-                    <button type="submit" class="btn btn-success me-2">
-                        <i class="bi bi-check-circle"></i> Save
-                    </button>
-                    <a asp-action="Index" class="btn btn-secondary">
-                        <i class="bi bi-x-circle"></i> Cancel
-                    </a>
-                </div>
-            </form>
+                </form>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
+</div>
 
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />
-   
 }

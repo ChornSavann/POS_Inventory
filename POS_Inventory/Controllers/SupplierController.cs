@@ -51,7 +51,7 @@ namespace POS_Inventory.Controllers
         public async Task<IActionResult> Edit(int id, Supplier supplier)
         {
             if (id != supplier.Id) return NotFound();
-            if (ModelState.IsValid)
+            if (!ModelState.IsValid)
             {
                 _context.Update(supplier);
                 await _context.SaveChangesAsync();
